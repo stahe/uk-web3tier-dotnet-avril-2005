@@ -1,0 +1,2138 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="Створення трирівневого веб-додатку за допомогою Spring.NET та VB.NET">
+      
+      
+        <meta name="author" content="Serge Tahé">
+      
+      
+        <link rel="canonical" href="https://stahe.github.io/uk-web3tier-dotnet-avril-2005/dodatki.html">
+      
+      
+        <link rel="prev" href="chastina-2.html">
+      
+      
+      
+        
+      
+      
+      <link rel="icon" href="assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.0">
+    
+    
+      
+        <title>3. Додатки - Створення трирівневого веб-додатку за допомогою Spring.NET та VB.NET</title>
+      
+    
+    
+      <link rel="stylesheet" href="assets/stylesheets/main.618322db.min.css">
+      
+        
+        <link rel="stylesheet" href="assets/stylesheets/palette.ab4e12ef.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+      <link rel="stylesheet" href="stylesheets/focus.css">
+    
+      <link rel="stylesheet" href="stylesheets/bidi.css">
+    
+    <script>__md_scope=new URL(".",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-EBZC3JVJNR"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    var siteName = "Створення трирівневого веб-додатку за допомогою Spring.NET та VB.NET";
+    gtag('config', 'G-EBZC3JVJNR', {
+        'page_title': siteName
+    });
+  </script>
+
+    
+    
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="blue" data-md-color-accent="purple">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#3" class="md-skip">
+          Skip to content
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Header">
+    <a href="index.html" title="Створення трирівневого веб-додатку за допомогою Spring.NET та VB.NET" class="md-header__button md-logo" aria-label="Створення трирівневого веб-додатку за допомогою Spring.NET та VB.NET" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            Створення трирівневого веб-додатку за допомогою Spring.NET та VB.NET
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              3. Додатки
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: light)" data-md-color-scheme="default" data-md-color-primary="blue" data-md-color-accent="purple"  aria-label="Перейти в темний режим"  type="radio" name="__palette" id="__palette_0">
+    
+      <label class="md-header__button md-icon" title="Перейти в темний режим" for="__palette_1" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a4 4 0 0 0-4 4 4 4 0 0 0 4 4 4 4 0 0 0 4-4 4 4 0 0 0-4-4m0 10a6 6 0 0 1-6-6 6 6 0 0 1 6-6 6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: dark)" data-md-color-scheme="slate" data-md-color-primary="blue" data-md-color-accent="purple"  aria-label="Перейти в світлий режим"  type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="Перейти в світлий режим" for="__palette_0" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 18c-.89 0-1.74-.2-2.5-.55C11.56 16.5 13 14.42 13 12s-1.44-4.5-3.5-5.45C10.26 6.2 11.11 6 12 6a6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Search">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Initializing search
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+      <div class="md-header__source">
+        <a href="https://stahe.github.io/uk-web3tier-dotnet-avril-2005" title="Go to repository" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
+  </div>
+  <div class="md-source__repository">
+    GitHub
+  </div>
+</a>
+      </div>
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+  
+
+<nav class="md-nav md-nav--primary md-nav--integrated" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="index.html" title="Створення трирівневого веб-додатку за допомогою Spring.NET та VB.NET" class="md-nav__button md-logo" aria-label="Створення трирівневого веб-додатку за допомогою Spring.NET та VB.NET" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    Створення трирівневого веб-додатку за допомогою Spring.NET та VB.NET
+  </label>
+  
+    <div class="md-nav__source">
+      <a href="https://stahe.github.io/uk-web3tier-dotnet-avril-2005" title="Go to repository" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
+  </div>
+  <div class="md-source__repository">
+    GitHub
+  </div>
+</a>
+    </div>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="index.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Ласкаво просимо
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="chastina-1.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    1. Частина 1
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="chastina-2.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    2. Частина 2
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    3. Додатки
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="dodatki.html" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    3. Додатки
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#31-visual-studionet-xp" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.1. Створення веб-проєкту за допомогою Visual Studio.net на сімейній платформі XP
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#32-cassini" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.2. Де знайти веб-сервер Cassini ?
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#33-spring" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.3. Де знайти Spring?
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#34-nunit" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.4. Де знайти Nunit?
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#35-sgbd-firebird" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.5. Де знайти SGBD — -версію Firebird?
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#36-ib-expert" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.6. Де знайти IB- Expert?
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#37-odbc-firebird" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.7. Встановлення та використання драйвера ODBC для [Firebird]
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#38" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.8. Встановлення драйвера
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#39-odbc" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.9. Створити джерело ODBC
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#310-odbc" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.10. Перевірте джерело ODBC
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#311-odbc-firebird" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.11. Рядок підключення джерела ODBC Firebird
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#312-sgbd-msde" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.12. Де знайти SGBD MSDE?
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#313-msde-manager" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.13. Де знайти MSDE Manager?
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#314-ems-ms-sql-manager" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.14. Де знайти EMS , MS та SQL Manager?
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#315-odbc-msde" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.15. Створити джерело ODBC [MSDE]
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#316-msde" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.16. Рядок підключення до бази даних MSDE
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+
+<h1 id="3">3. <span style="color: #365f91">Додатки</span></h1>
+<p><span id="refheadingtoc607501485261408" name="refheadingtoc607501485261408" class="odt-bookmark-anchor"></span>
+<span id="xp" name="xp" class="odt-bookmark-anchor"></span></p>
+<h2 id="31-visual-studionet-xp">3.1. <span style="color: #4f81bd"><strong>Створення веб-проєкту за допомогою Visual Studio.net на сімейній платформі</strong> <strong>XP</strong></span></h2>
+<p>Visual Studio.net дозволяє створювати різні типи проектів:</p>
+<p><img src="images/10000000000000F900000095DAB762AC.png" width="174" height="104" style="width:4.611cm;height:2.759cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000000F900000095DAB762AC.png" /></p>
+<p>Для створення веб-додатку зазвичай обирають тип [Application Web ASP.NET]. Цей тип проекту вимагає наявності локального або віддаленого веб-сервера IIS. Якщо ви працюєте на комп’ютері з ОС Windows XP, такого сервера немає, і його неможливо встановити. Отже, створити проєкт типу [Application Web ASP.NET] неможливо.</p>
+<p>Цю проблему можна обійти, змирившись із деякими незначними незручностями. Достатньо:</p>
+<ul>
+  <li>використовувати веб-сервер Cassini замість сервера IIS. Він доступний безкоштовно на сайті Microsoft.
+  </li>
+  <li>використовувати проект [Bibliothèque de classes] замість проекту [Application Web ASP.NET]
+  </li>
+</ul>
+
+<p>Створимо простий проєкт, який продемонструє, як це зробити.</p>
+<ul>
+  <li>Створити проект [Bibliothèque de classes]
+  </li>
+</ul>
+
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/10000000000000A0000000813CE641B7.png" width="112" height="90" style="display:inline-block; margin:4px;width:2.96cm;height:2.388cm;" class="odt-zoomable" data-zoom-src="images/10000000000000A0000000813CE641B7.png" /></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/100000000000013100000096C4301070.png" width="214" height="105" style="display:inline-block; margin:4px;width:5.65cm;height:2.778cm;" class="odt-zoomable" data-zoom-src="images/100000000000013100000096C4301070.png" /></td></tr></table>
+
+<ul>
+  <li>видалити [Class1.vb]
+  </li>
+</ul>
+
+<p><img src="images/100000000000009F0000005F54B0F3AF.png" width="111" height="66" style="width:2.939cm;height:1.759cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000009F0000005F54B0F3AF.png" /></p>
+<ul>
+  <li>додати до проекту новий елемент типу [Fichier texte] і назвати його [demo.aspx]:
+  </li>
+</ul>
+
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/10000000000001E30000009420EB2805.png" width="340" height="104" style="display:inline-block; margin:4px;width:8.998cm;height:2.755cm;" class="odt-zoomable" data-zoom-src="images/10000000000001E30000009420EB2805.png" /></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/10000000000000A7000000D24994CA81.png" width="117" height="147" style="display:inline-block; margin:4px;width:3.089cm;height:3.888cm;" class="odt-zoomable" data-zoom-src="images/10000000000000A7000000D24994CA81.png" /></td></tr></table>
+
+<ul>
+  <li>файл [demo.aspx] розпізнається як веб-сторінка, і до нього прив’язується редактор сторінок. Він має дві панелі:
+  </li>
+  <li>[design] для графічного створення сторінки
+  </li>
+  <li>[HTML] — для доступу до коду сторінки HTML
+  </li>
+</ul>
+
+<p><img src="images/1000000000000295000001199208A46B.png" width="463" height="196" style="width:12.24cm;height:5.198cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/1000000000000295000001199208A46B.png" /></p>
+<ul>
+  <li>натиснути [Affichage/Code], щоб відобразити частину коду VB сторінки. Нічого не відбувається. Доступ до коду VB сторінки відсутній.
+  </li>
+</ul>
+
+<ul>
+  <li>перейти до панелі [HTML] і ввести код, який пов’яже сторінку [demo.aspx] з кодом [demo.aspx.vb]:
+  </li>
+</ul>
+
+<p><img src="images/10000000000003070000004D642C56D1.png" width="680" height="68" style="width:17.995cm;height:1.787cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000003070000004D642C56D1.png" /></p>
+<ul>
+  <li>запросити код перевірки, пов&#x27;язаний із цією сторінкою, за допомогою [Affichage code - F7]. Отримуємо файл [demo.aspx.vb]:
+  </li>
+</ul>
+
+<p><img src="images/1000000000000262000000E27ABF392F.png" width="427" height="158" style="width:11.298cm;height:4.187cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/1000000000000262000000E27ABF392F.png" /></p>
+<ul>
+  <li>сторінка [demo.aspx] тепер розпізнається як веб-сторінка [.aspx] із пов’язаним кодом [.aspx.vb].
+  </li>
+</ul>
+
+<ul>
+  <li>Повернімося до панелі [Design] з [demo.aspx] і намалюємо наступну сторінку:
+  </li>
+</ul>
+
+<p><img src="images/10000000000000C700000042DA491691.png" width="159" height="53" style="width:4.209cm;height:1.401cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000000C700000042DA491691.png" /></p>
+<p>Сторінка містить текст та серверний компонент типу [Label] з ідентифікатором [lblHeure].</p>
+<ul>
+  <li>Перейдемо до панелі [HTML]. Там ми бачимо такий код:
+  </li>
+</ul>
+
+<div class="highlight"><pre><span></span><code><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a>&lt;%@ Page codebehind=&quot;demo.aspx.vb&quot; inherits=&quot;demo.demo&quot; autoeventwireup=&quot;false&quot; Language=&quot;vb&quot; %&gt;
+<a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a>Démo ASPX, il est
+<a id="__codelineno-0-3" name="__codelineno-0-3" href="#__codelineno-0-3"></a>&lt;asp:Label id=&quot;lblHeure&quot; runat=&quot;server&quot;&gt;&lt;/asp:Label&gt;
+</code></pre></div>
+<p>Цей код є неповним з точки зору синтаксису HTML. Доповнимо його:</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a><span class="err">&lt;</span>%@ Page codebehind=&quot;demo.aspx.vb&quot; inherits=&quot;demo.demo&quot; autoeventwireup=&quot;false&quot; Language=&quot;vb&quot; %&gt;
+<a id="__codelineno-1-2" name="__codelineno-1-2" href="#__codelineno-1-2"></a><span class="p">&lt;</span><span class="nt">html</span><span class="p">&gt;</span>
+<a id="__codelineno-1-3" name="__codelineno-1-3" href="#__codelineno-1-3"></a>    <span class="p">&lt;</span><span class="nt">head</span><span class="p">&gt;</span>
+<a id="__codelineno-1-4" name="__codelineno-1-4" href="#__codelineno-1-4"></a>        <span class="p">&lt;</span><span class="nt">title</span><span class="p">&gt;</span>démo ASPX<span class="p">&lt;/</span><span class="nt">title</span><span class="p">&gt;&lt;/</span><span class="nt">head</span><span class="p">&gt;</span>
+<a id="__codelineno-1-5" name="__codelineno-1-5" href="#__codelineno-1-5"></a>    <span class="p">&lt;</span><span class="nt">body</span><span class="p">&gt;</span>
+<a id="__codelineno-1-6" name="__codelineno-1-6" href="#__codelineno-1-6"></a>        Démo ASPX, il est
+<a id="__codelineno-1-7" name="__codelineno-1-7" href="#__codelineno-1-7"></a>        <span class="p">&lt;</span><span class="nt">asp:Label</span> <span class="na">id</span><span class="o">=</span><span class="s">&quot;lblHeure&quot;</span> <span class="na">runat</span><span class="o">=</span><span class="s">&quot;server&quot;</span><span class="p">&gt;&lt;/</span><span class="nt">asp:Label</span><span class="p">&gt;</span>
+<a id="__codelineno-1-8" name="__codelineno-1-8" href="#__codelineno-1-8"></a>    <span class="p">&lt;/</span><span class="nt">body</span><span class="p">&gt;</span>
+<a id="__codelineno-1-9" name="__codelineno-1-9" href="#__codelineno-1-9"></a><span class="p">&lt;/</span><span class="nt">html</span><span class="p">&gt;</span>
+</code></pre></div>
+<ul>
+  <li>Перейдемо до коду [demo.aspx.vb], щоб вписати туди контрольний код, який встановить час у компоненті [lblHeure]. Помітимо, що цей код не розпізнається Intellisense — інструментом, що допомагає при написанні коду.
+  </li>
+  <li>Закрийте [demo.aspx] та [demo.aspx.vb], попередньо збереживши їх, а потім знову відкрийте їх. Перейдіть до коду [demo.aspx.vb]. Цього разу компонент [lblHeure] з [demo.aspx] правильно розпізнається Intellisense в коді [demo.aspx.vb]. Доповніть код:
+  </li>
+</ul>
+
+<p><img src="images/10000000000001B7000000CDDA9F7693.png" width="351" height="164" style="width:9.289cm;height:4.337cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000001B7000000CDDA9F7693.png" /></p>
+<ul>
+  <li>згенеруйте проєкт за допомогою [Générer/Générer demo]. Якщо генерація пройде успішно, файл DLL буде згенеровано у папці [bin] проєкту:
+  </li>
+</ul>
+
+<p><img src="images/100000000000011B0000004DFC93CCC4.png" width="283" height="77" style="width:7.484cm;height:2.036cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000011B0000004DFC93CCC4.png" /></p>
+<ul>
+  <li>Ми готові до тестування. Налаштовуємо сервер Cassini (див. наступний абзац) наступним чином:
+  </li>
+</ul>
+
+<p><img src="images/100000000000018F000000C90BEB60D4.png" width="279" height="141" style="width:7.391cm;height:3.718cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000018F000000C90BEB60D4.png" /></p>
+<p>Ціль ярлика для Cassini задається так: </p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-2-1" name="__codelineno-2-1" href="#__codelineno-2-1"></a>&quot;E:\Program Files\Microsoft ASP.NET Web Matrix\v0.6.812\WebServer.exe&quot; /path:&quot;D:\temp\07-04-05\demo&quot; /vpath:&quot;/demo&quot;
+</code></pre></div>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div markdown="block">
+<div class="highlight"><pre><span></span><code><a id="__codelineno-3-1" name="__codelineno-3-1" href="#__codelineno-3-1"></a>E:\..\WebServer.exe
+</code></pre></div>
+</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">шлях до виконуваного файлу</div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div markdown="block">
+<div class="highlight"><pre><span></span><code><a id="__codelineno-4-1" name="__codelineno-4-1" href="#__codelineno-4-1"></a>D:\temp\07-04-05\demo
+</code></pre></div>
+</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">шлях до папки веб-проекту Visual Studio</div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div markdown="block">
+<div class="highlight"><pre><span></span><code><a id="__codelineno-5-1" name="__codelineno-5-1" href="#__codelineno-5-1"></a>/demo
+</code></pre></div>
+</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">відповідний віртуальний шлях</div></td></tr></table>
+
+<ul>
+  <li>Запустіть Cassini. Його піктограма з&#x27;явиться на панелі завдань. Клацніть на ній правою кнопкою миші та виберіть опцію [Show details], щоб перевірити правильність налаштування веб-сервера:
+  </li>
+</ul>
+
+<p><img src="images/10000000000001A8000000DEBE86C217.png" width="339" height="178" style="width:8.968cm;height:4.701cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000001A8000000DEBE86C217.png" /></p>
+<ul>
+  <li> У браузері відкрийте сторінку, яку ми створили, ввівши URL [http://localhost/demo/demo.aspx]. Ми отримаємо такий результат:
+  </li>
+</ul>
+
+<p><img src="images/10000000000001AD000000850A1F3875.png" width="343" height="107" style="width:9.081cm;height:2.819cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000001AD000000850A1F3875.png" /></p>
+<p>Нам вдалося створити веб-додаток у Visual Studio, використовуючи:</p>
+<ul>
+  <li>проекту типу [bibliothèque de classes]
+  </li>
+  <li>веб-сервера Cassini
+  </li>
+</ul>
+
+<p>Тепер ми знаємо, як створювати веб-додатки на комп’ютерах, що не мають сервера IIS, як-от на комп’ютерах із Windows XP, сімейна версія.</p>
+<p><span id="refheadingtoc109730452231679" name="refheadingtoc109730452231679" class="odt-bookmark-anchor"></span>
+<span id="cassini" name="cassini" class="odt-bookmark-anchor"></span></p>
+<h2 id="32-cassini">3.2. <span style="color: #4f81bd"><strong>Де знайти веб-сервер Cassini</strong> <strong>?</strong></span></h2>
+<p>Для роботи з платформою .NET від Microsoft можна використовувати веб-сервер Cassini. Він доступний через продукт під назвою [WebMatrix], який є безкоштовним середовищем веб-розробки на платформах .NET, доступним на URL: </p>
+<p><img src="images/100000000000027700000130BF83E1F5.png" width="441" height="213" style="width:11.679cm;height:5.629cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000027700000130BF83E1F5.png" /></p>
+<p>Будемо уважно слідкувати за процедурою встановлення продукту:</p>
+<ul>
+  <li>завантажити та встановити платформу .NET (версія 1.1 від березня 2004 року)
+  </li>
+  <li>завантажити та встановити WebMatrix
+  </li>
+  <li>завантажити та встановити MSDE (Microsoft Data Engine) — обмежену версію SQL Server.
+  </li>
+</ul>
+
+<p>Після завершення встановлення продукт [WebMatrix] буде доступний у списку встановлених програм:</p>
+<p><img src="images/1000000000000196000000573DB796C0.png" width="325" height="70" style="width:8.588cm;height:1.84cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/1000000000000196000000573DB796C0.png" /></p>
+<p>Посилання [ASP.NET] Web Matrix запускає IDE для розробки ASP.NET:</p>
+<p><img src="images/100000000000022E00000197561B2721.png" width="390" height="285" style="width:10.328cm;height:7.541cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000022E00000197561B2721.png" /></p>
+<p>Посилання [Class Browser] запускає інструмент перегляду класів .NET:</p>
+<p><img src="images/1000000000000207000000C4C12F91AA.png" width="363" height="137" style="width:9.61cm;height:3.628cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/1000000000000207000000C4C12F91AA.png" /></p>
+<p>Щоб перевірити встановлення, запустимо [WebMatrix]:</p>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/10000000000003A3000003448DD12D45.png" width="466" height="418" style="display:inline-block; margin:4px;width:12.317cm;height:11.06cm;" class="odt-zoomable" data-zoom-src="images/10000000000003A3000003448DD12D45.png" /></td></tr></table>
+
+<p>Під час першого запуску [WebMatrix] запитує параметри нового projet.C — це його конфігурація за замовчуванням. Можна налаштувати програму так, щоб це діалогове вікно не з’являлося під час запуску. Це можна зробити за допомогою опції [File/New File]. [WebMatrix] дозволяє створювати шаблони для різних веб-додатків. Вище ми вказали за допомогою (1), що хочемо створити додаток [ASP.ET Page], який є веб-сторінкою. За допомогою (2) ми вказуємо папку, в якій буде розміщена ця веб-сторінка. У (3) ми вказуємо назву сторінки. Вона повинна мати розширення .aspx. Нарешті, у (4) ми вказуємо, що хочемо працювати з мовою VB.NET, причому [WebMatrix] також підтримує мови C# та J#. Після цього [WebMatrix] відображає сторінку редагування файлу [demo1.aspx]. У ній ми розміщуємо такий код:</p>
+<p><img src="images/100000000000012D00000079AF7637E9.png" width="241" height="97" style="width:6.368cm;height:2.558cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000012D00000079AF7637E9.png" /></p>
+<ul>
+  <li>Вкладка [Design] дозволяє «намалювати» веб-сторінку, яку ми хочемо створити. Це відбувається так само, як у IDE для створення додатків Windows.
+  </li>
+  <li>Графічне проектування веб-сторінки у [Design] згенерує код HTML у вкладці [HTML]
+  </li>
+  <li>веб-сторінка може містити елементи управління, що генерують події, на які потрібно реагувати, наприклад, кнопку. Ці події оброблятиметься кодом VB.NET, який розміщуватиметься у вкладці [Code]
+  </li>
+  <li>у підсумку файл demo1.aspx є текстовим файлом, що поєднує код HTML та код VB.NET, що є результатом графічного проектування, виконаного у [Design], коду HTML, який було додано вручну у файл [HTML], та коду VB.NET, розміщеного у файлі [Code]. Повний файл доступний на вкладці [All].
+  </li>
+  <li>Досвідчений розробник ASP.ET може створити файл demo1.aspx безпосередньо за допомогою текстового редактора без використання будь-якого IDE.
+  </li>
+</ul>
+
+<p>Виберемо опцію [All]. Бачимо, що [WebMatrix] вже згенерував код:</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-6-1" name="__codelineno-6-1" href="#__codelineno-6-1"></a><span class="err">&lt;</span>%@ Page Language=&quot;VB&quot; %&gt;
+<a id="__codelineno-6-2" name="__codelineno-6-2" href="#__codelineno-6-2"></a><span class="p">&lt;</span><span class="nt">script</span> <span class="na">runat</span><span class="o">=</span><span class="s">&quot;server&quot;</span><span class="p">&gt;</span>
+<a id="__codelineno-6-3" name="__codelineno-6-3" href="#__codelineno-6-3"></a>
+<a id="__codelineno-6-4" name="__codelineno-6-4" href="#__codelineno-6-4"></a><span class="w">     </span><span class="s1">&#39; Вставте тут код сторінки</span>
+<a id="__codelineno-6-5" name="__codelineno-6-5" href="#__codelineno-6-5"></a><span class="s1">    &#39;</span>
+<a id="__codelineno-6-6" name="__codelineno-6-6" href="#__codelineno-6-6"></a>
+<a id="__codelineno-6-7" name="__codelineno-6-7" href="#__codelineno-6-7"></a><span class="p">&lt;/</span><span class="nt">script</span><span class="p">&gt;</span>
+<a id="__codelineno-6-8" name="__codelineno-6-8" href="#__codelineno-6-8"></a><span class="p">&lt;</span><span class="nt">html</span><span class="p">&gt;</span>
+<a id="__codelineno-6-9" name="__codelineno-6-9" href="#__codelineno-6-9"></a><span class="p">&lt;</span><span class="nt">head</span><span class="p">&gt;</span>
+<a id="__codelineno-6-10" name="__codelineno-6-10" href="#__codelineno-6-10"></a><span class="p">&lt;/</span><span class="nt">head</span><span class="p">&gt;</span>
+<a id="__codelineno-6-11" name="__codelineno-6-11" href="#__codelineno-6-11"></a><span class="p">&lt;</span><span class="nt">body</span><span class="p">&gt;</span>
+<a id="__codelineno-6-12" name="__codelineno-6-12" href="#__codelineno-6-12"></a>    <span class="p">&lt;</span><span class="nt">form</span> <span class="na">runat</span><span class="o">=</span><span class="s">&quot;server&quot;</span><span class="p">&gt;</span>
+<a id="__codelineno-6-13" name="__codelineno-6-13" href="#__codelineno-6-13"></a>         <span class="cm">&lt;!-- Вставте тут вміст --&gt;</span>
+<a id="__codelineno-6-14" name="__codelineno-6-14" href="#__codelineno-6-14"></a>    <span class="p">&lt;/</span><span class="nt">form</span><span class="p">&gt;</span>
+<a id="__codelineno-6-15" name="__codelineno-6-15" href="#__codelineno-6-15"></a><span class="p">&lt;/</span><span class="nt">body</span><span class="p">&gt;</span>
+<a id="__codelineno-6-16" name="__codelineno-6-16" href="#__codelineno-6-16"></a><span class="p">&lt;/</span><span class="nt">html</span><span class="p">&gt;</span>
+</code></pre></div>
+<p>Ми не будемо тут намагатися пояснити цей код. Ми перетворюємо його наступним чином:</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-7-1" name="__codelineno-7-1" href="#__codelineno-7-1"></a><span class="p">&lt;</span><span class="nt">html</span><span class="p">&gt;</span>
+<a id="__codelineno-7-2" name="__codelineno-7-2" href="#__codelineno-7-2"></a><span class="p">&lt;</span><span class="nt">head</span><span class="p">&gt;</span>
+<a id="__codelineno-7-3" name="__codelineno-7-3" href="#__codelineno-7-3"></a>    <span class="p">&lt;</span><span class="nt">title</span><span class="p">&gt;</span>Démo asp.net <span class="p">&lt;/</span><span class="nt">title</span><span class="p">&gt;</span>
+<a id="__codelineno-7-4" name="__codelineno-7-4" href="#__codelineno-7-4"></a><span class="p">&lt;/</span><span class="nt">head</span><span class="p">&gt;</span>
+<a id="__codelineno-7-5" name="__codelineno-7-5" href="#__codelineno-7-5"></a><span class="p">&lt;</span><span class="nt">body</span><span class="p">&gt;</span>
+<a id="__codelineno-7-6" name="__codelineno-7-6" href="#__codelineno-7-6"></a>    Il est <span class="err">&lt;</span>% =Date.Now.ToString(&quot;hh:mm:ss&quot;) %&gt;
+<a id="__codelineno-7-7" name="__codelineno-7-7" href="#__codelineno-7-7"></a><span class="p">&lt;/</span><span class="nt">body</span><span class="p">&gt;</span>
+<a id="__codelineno-7-8" name="__codelineno-7-8" href="#__codelineno-7-8"></a><span class="p">&lt;/</span><span class="nt">html</span><span class="p">&gt;</span>
+</code></pre></div>
+<p>Наведений вище код є поєднанням коду HTML та коду VB.NET. Він розміщений у тегах &lt;% ... %&gt;. Для виконання цього коду ми використовуємо опцію [View/Start]. [WebMatrix] запускає веб-сервер Cassini, якщо він ще не запущений </p>
+<p><img src="images/10000000000001BE0000012C81C4137D.png" width="312" height="210" style="width:8.259cm;height:5.547cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000001BE0000012C81C4137D.png" /></p>
+<p>Можна прийняти значення за замовчуванням, запропоновані в цьому діалоговому вікні, та вибрати опцію [Start]. Веб-сервер тепер активний. [WebMatrix] запустить браузер за замовчуванням на комп’ютері, на якому він знаходиться, і запросить URL http://localhost:8080/demo1.aspx:</p>
+<p><img src="images/10000000000001D60000006273BDCF3F.png" width="376" height="78" style="width:9.948cm;height:2.071cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000001D60000006273BDCF3F.png" /></p>
+<p>Сервер Cassini можна використовувати поза межами [WebMatrix]. Виконуваний файл сервера знаходиться в &lt;WebMatrix&gt;\&lt;версія&gt;\WebServer.exe, де &lt;WebMatrix&gt; — це каталог інсталяції [WebMatrix], а &lt;version&gt; — його номер версії:</p>
+<p><img src="images/10000000000001750000011B3CCCC791.png" width="261" height="198" style="width:6.907cm;height:5.241cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000001750000011B3CCCC791.png" /></p>
+<p>Відкриємо вікно командного рядка та перейдемо до папки сервера Cassini:</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-8-1" name="__codelineno-8-1" href="#__codelineno-8-1"></a>E:\Program Files\Microsoft ASP.NET Web Matrix\v0.6.812&gt;dir
+<a id="__codelineno-8-2" name="__codelineno-8-2" href="#__codelineno-8-2"></a>...
+<a id="__codelineno-8-3" name="__codelineno-8-3" href="#__codelineno-8-3"></a>29/05/2003  11:00               53 248 WebServer.exe
+<a id="__codelineno-8-4" name="__codelineno-8-4" href="#__codelineno-8-4"></a>...
+</code></pre></div>
+<p>Запустимо [WebServer.exe] без параметрів:</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-9-1" name="__codelineno-9-1" href="#__codelineno-9-1"></a>E:\Program Files\Microsoft ASP.NET Web Matrix\v0.6.812&gt;webserver
+</code></pre></div>
+<p>З&#x27;являється вікно довідки:</p>
+<p><img src="images/10000000000001E20000014D867BCBA8.png" width="386" height="266" style="width:10.201cm;height:7.049cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000001E20000014D867BCBA8.png" /></p>
+<p>Програма [WebServer], яку також називають веб-сервером Cassini, підтримує три параметри:</p>
+<ul>
+  <li><b>/port</b>: номер порту веб-сервісу. Може бути будь-яким. За замовчуванням — 80
+  </li>
+  <li><b>/path</b>: фізичний шлях до папки на диску
+  </li>
+  <li><b>/vpath</b>: віртуальна папка, пов’язана з попередньою фізичною папкою. Зверніть увагу на те, що синтаксис не /path=шлях, а /vpath:шлях, на відміну від того, що вказано у прикладі [Example] у вікні довідки вище.
+  </li>
+</ul>
+
+<p>Помістимо файл [demo1.aspx] у таку папку: </p>
+<p><img src="images/100000000000014A0000004F293092FD.png" width="330" height="79" style="width:8.728cm;height:2.088cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000014A0000004F293092FD.png" /></p>
+<p>Прив’яжемо до фізичної папки [d:\data\devel\webmatrix] віртуальну папку [/webmatrix]. Веб-сервер можна запустити таким чином:</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-10-1" name="__codelineno-10-1" href="#__codelineno-10-1"></a>E:\Program Files\Microsoft ASP.NET Web Matrix\v0.6.812&gt;webserver /port:100 /path:&quot;d:\data\devel\webmatrix&quot; /vpath:&quot;/webmatrix&quot;
+</code></pre></div>
+<p>Сервер Cassini стає активним, і його піктограма з’являється на панелі завдань. Якщо двічі клацнути на ній:</p>
+<p><img src="images/10000000000001A8000000DF096B245B.png" width="339" height="178" style="width:8.968cm;height:4.718cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000001A8000000DF096B245B.png" /></p>
+<p>З’являться параметри запуску сервера. Також є можливість зупинити [Stop] або перезапустити [Restart] веб-сервер. Якщо натиснути на посилання [Root URL], у браузері відкриється коренева папка веб-дерева сервера:</p>
+<p><img src="images/10000000000001C3000000E9014D2A3A.png" width="361" height="186" style="width:9.541cm;height:4.928cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000001C3000000E9014D2A3A.png" /></p>
+<p>Перейдемо за посиланням [demos]:</p>
+<p><img src="images/10000000000001D6000000E22471000D.png" width="376" height="181" style="width:9.948cm;height:4.778cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000001D6000000E22471000D.png" /></p>
+<p>а потім за посиланням [demo1.aspx]:</p>
+<p><img src="images/1000000000000219000000849C35A808.png" width="429" height="105" style="width:11.358cm;height:2.789cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/1000000000000219000000849C35A808.png" /></p>
+<p>Отже, бачимо, що якщо фізична папка P=[d:\data\devel\webmatrix] була пов’язана з віртуальною папкою V=[/webmatrix], а сервер працює на порту 100, веб-сторінка [demo1.aspx], яка фізично знаходиться в [P\demos], буде доступна локально через URL [http://localhost:100/V/demos/demo1.aspx].</p>
+<p>Щоб не доводилося запускати сервер Cassini через вікно DOS, можна створити ярлик до виконуваного файлу сервера з такими властивостями:</p>
+<p><img src="images/1000000000000162000000F01B69943F.png" width="283" height="192" style="width:7.488cm;height:5.078cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/1000000000000162000000F01B69943F.png" /></p>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div markdown="block">
+<div class="highlight"><pre><span></span><code><a id="__codelineno-11-1" name="__codelineno-11-1" href="#__codelineno-11-1"></a>Cible
+</code></pre></div>
+</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">&quot;C:\Program Files\Microsoft ASP.NET Web Matrix\v0.6.812\WebServer.exe&quot; /port:80 /path:&quot;D:\data\serge\travail\2004-2005\aspnet\webarticles-010405\version3\web&quot; /vpath:&quot;/webarticles&quot;</div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div markdown="block">
+<div class="highlight"><pre><span></span><code><a id="__codelineno-12-1" name="__codelineno-12-1" href="#__codelineno-12-1"></a>Démarrer dans
+</code></pre></div>
+</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">&quot;C:\Program Files\Microsoft ASP.NET Web Matrix\v0.6.812&quot;</div></td></tr></table>
+
+<p><span id="refnumpara62207452231679" name="refnumpara62207452231679" class="odt-bookmark-anchor"></span></p>
+<h2 id="33-spring">3.3. <span style="color: #4f81bd">Де знайти Spring?</span></h2>
+<p>Головний сайт Spring — [http://www.springframework.org/]. Це сайт версії для Java. Версія .NET, яка наразі перебуває на стадії розробки (квітень 2005 року), розміщена за адресою [http://www.springframework.net/].</p>
+<p><img src="images/100000000000024C000000FE6C7B1B5C.png" width="588" height="254" style="width:15.556cm;height:6.719cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000024C000000FE6C7B1B5C.png" /></p>
+<p>Сторінка для завантаження знаходиться за адресою [SourceForge]:</p>
+<p><img src="images/10000000000000FD00000072F66EC4CE.png" width="253" height="114" style="width:6.692cm;height:3.014cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000000FD00000072F66EC4CE.png" /></p>
+<p>Після завантаження вищезазначеного zip-файлу розпакуйте його:</p>
+<p><img src="images/1000000000000121000000E3DA222279.png" width="289" height="227" style="width:7.645cm;height:6.004cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/1000000000000121000000E3DA222279.png" /></p>
+<p>У цьому документі ми використовували лише вміст папки [bin]:</p>
+<p><img src="images/10000000000001430000004EE3173F0F.png" width="323" height="78" style="width:8.543cm;height:2.064cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000001430000004EE3173F0F.png" /></p>
+<p>У проєкті Visual Studio, де використовується Spring, необхідно систематично виконувати дві дії:</p>
+<ul>
+  <li>помістити вищезазначені файли в папку [bin] проекту
+  </li>
+  <li>додати до проекту посилання на збірку [Spring.Core.dll]
+  </li>
+</ul>
+
+<p><span id="refheadingtoc62204452231679" name="refheadingtoc62204452231679" class="odt-bookmark-anchor"></span></p>
+<h2 id="34-nunit">3.4. <span style="color: #4f81bd">Де знайти Nunit?</span></h2>
+<p>Головний сайт Nunit — [http://www.nunit.org/]. Версія, доступна у квітні 2005 року, — 2.2.0:</p>
+<p><img src="images/1000000000000290000000CBDD474B0A.png" width="656" height="203" style="width:17.353cm;height:5.369cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/1000000000000290000000CBDD474B0A.png" /></p>
+<p>Завантажте цю версію та встановіть її. Під час встановлення створюється папка, у якій знаходиться графічна тестова версія:</p>
+<p>Найцікавіше знаходиться у папці [bin]:</p>
+<p><img src="images/100000000000007A00000049BCD87A2C.png" width="122" height="73" style="width:3.226cm;height:1.93cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000007A00000049BCD87A2C.png" /></p>
+<p><img src="images/10000000000000AA000001495C2011F1.png" width="170" height="329" style="width:4.496cm;height:8.701cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000000AA000001495C2011F1.png" /></p>
+<p>Стрілка вище вказує на графічну утиліту для тестування. Під час встановлення також були додані нові елементи до репозиторію збірки Visual Studio, які ми зараз розглянемо.</p>
+<p>Створимо такий проект у Visual Studio:</p>
+<p><img src="images/10000000000000BB000000AECC96C4FF.png" width="150" height="139" style="width:3.958cm;height:3.678cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000000BB000000AECC96C4FF.png" /></p>
+<p>Клас, що тестується, знаходиться у файлі [Personne.vb]:</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-13-1" name="__codelineno-13-1" href="#__codelineno-13-1"></a><span class="k">Public</span><span class="w"> </span><span class="k">Class</span><span class="w"> </span><span class="nc">Personne</span>
+<a id="__codelineno-13-2" name="__codelineno-13-2" href="#__codelineno-13-2"></a>
+<a id="__codelineno-13-3" name="__codelineno-13-3" href="#__codelineno-13-3"></a><span class="w">     </span><span class="c">&#39; приватні поля</span>
+<a id="__codelineno-13-4" name="__codelineno-13-4" href="#__codelineno-13-4"></a><span class="w">    </span><span class="k">Private</span><span class="w"> </span><span class="n">_nom</span><span class="w"> </span><span class="ow">As</span><span class="w"> </span><span class="kt">String</span>
+<a id="__codelineno-13-5" name="__codelineno-13-5" href="#__codelineno-13-5"></a><span class="w">    </span><span class="k">Private</span><span class="w"> </span><span class="n">_age</span><span class="w"> </span><span class="ow">As</span><span class="w"> </span><span class="kt">Integer</span>
+<a id="__codelineno-13-6" name="__codelineno-13-6" href="#__codelineno-13-6"></a>
+<a id="__codelineno-13-7" name="__codelineno-13-7" href="#__codelineno-13-7"></a><span class="w">     </span><span class="c">&#39; конструктор за замовчуванням</span>
+<a id="__codelineno-13-8" name="__codelineno-13-8" href="#__codelineno-13-8"></a><span class="w">    </span><span class="k">Public</span><span class="w"> </span><span class="k">Sub</span><span class="w"> </span><span class="nf">New</span><span class="p">()</span>
+<a id="__codelineno-13-9" name="__codelineno-13-9" href="#__codelineno-13-9"></a><span class="w">    </span><span class="k">End</span><span class="w"> </span><span class="k">Sub</span>
+<a id="__codelineno-13-10" name="__codelineno-13-10" href="#__codelineno-13-10"></a>
+<a id="__codelineno-13-11" name="__codelineno-13-11" href="#__codelineno-13-11"></a><span class="w">     </span><span class="c">&#39; властивості, пов’язані з приватними полями</span>
+<a id="__codelineno-13-12" name="__codelineno-13-12" href="#__codelineno-13-12"></a><span class="w">    </span><span class="k">Public</span><span class="w"> </span><span class="k">Property</span><span class="w"> </span><span class="nf">nom</span><span class="p">()</span><span class="w"> </span><span class="ow">As</span><span class="w"> </span><span class="kt">String</span>
+<a id="__codelineno-13-13" name="__codelineno-13-13" href="#__codelineno-13-13"></a><span class="w">        </span><span class="k">Get</span>
+<a id="__codelineno-13-14" name="__codelineno-13-14" href="#__codelineno-13-14"></a><span class="w">            </span><span class="k">Return</span><span class="w"> </span><span class="n">_nom</span>
+<a id="__codelineno-13-15" name="__codelineno-13-15" href="#__codelineno-13-15"></a><span class="w">        </span><span class="k">End</span><span class="w"> </span><span class="k">Get</span>
+<a id="__codelineno-13-16" name="__codelineno-13-16" href="#__codelineno-13-16"></a><span class="w">        </span><span class="k">Set</span><span class="p">(</span><span class="k">ByVal</span><span class="w"> </span><span class="n">Value</span><span class="w"> </span><span class="ow">As</span><span class="w"> </span><span class="kt">String</span><span class="p">)</span>
+<a id="__codelineno-13-17" name="__codelineno-13-17" href="#__codelineno-13-17"></a><span class="w">            </span><span class="n">_nom</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">Value</span>
+<a id="__codelineno-13-18" name="__codelineno-13-18" href="#__codelineno-13-18"></a><span class="w">        </span><span class="k">End</span><span class="w"> </span><span class="k">Set</span>
+<a id="__codelineno-13-19" name="__codelineno-13-19" href="#__codelineno-13-19"></a><span class="w">    </span><span class="k">End</span><span class="w"> </span><span class="k">Property</span>
+<a id="__codelineno-13-20" name="__codelineno-13-20" href="#__codelineno-13-20"></a>
+<a id="__codelineno-13-21" name="__codelineno-13-21" href="#__codelineno-13-21"></a><span class="w">    </span><span class="k">Public</span><span class="w"> </span><span class="k">Property</span><span class="w"> </span><span class="nf">age</span><span class="p">()</span><span class="w"> </span><span class="ow">As</span><span class="w"> </span><span class="kt">Integer</span>
+<a id="__codelineno-13-22" name="__codelineno-13-22" href="#__codelineno-13-22"></a><span class="w">        </span><span class="k">Get</span>
+<a id="__codelineno-13-23" name="__codelineno-13-23" href="#__codelineno-13-23"></a><span class="w">            </span><span class="k">Return</span><span class="w"> </span><span class="n">_age</span>
+<a id="__codelineno-13-24" name="__codelineno-13-24" href="#__codelineno-13-24"></a><span class="w">        </span><span class="k">End</span><span class="w"> </span><span class="k">Get</span>
+<a id="__codelineno-13-25" name="__codelineno-13-25" href="#__codelineno-13-25"></a><span class="w">        </span><span class="k">Set</span><span class="p">(</span><span class="k">ByVal</span><span class="w"> </span><span class="n">Value</span><span class="w"> </span><span class="ow">As</span><span class="w"> </span><span class="kt">Integer</span><span class="p">)</span>
+<a id="__codelineno-13-26" name="__codelineno-13-26" href="#__codelineno-13-26"></a><span class="w">            </span><span class="n">_age</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">Value</span>
+<a id="__codelineno-13-27" name="__codelineno-13-27" href="#__codelineno-13-27"></a><span class="w">        </span><span class="k">End</span><span class="w"> </span><span class="k">Set</span>
+<a id="__codelineno-13-28" name="__codelineno-13-28" href="#__codelineno-13-28"></a><span class="w">    </span><span class="k">End</span><span class="w"> </span><span class="k">Property</span>
+<a id="__codelineno-13-29" name="__codelineno-13-29" href="#__codelineno-13-29"></a>
+<a id="__codelineno-13-30" name="__codelineno-13-30" href="#__codelineno-13-30"></a><span class="w">     </span><span class="c">&#39; ідентифікаційний рядок</span>
+<a id="__codelineno-13-31" name="__codelineno-13-31" href="#__codelineno-13-31"></a><span class="w">    </span><span class="k">Public</span><span class="w"> </span><span class="k">Overrides</span><span class="w"> </span><span class="k">Function</span><span class="w"> </span><span class="nf">tostring</span><span class="p">()</span><span class="w"> </span><span class="ow">As</span><span class="w"> </span><span class="kt">String</span>
+<a id="__codelineno-13-32" name="__codelineno-13-32" href="#__codelineno-13-32"></a><span class="w">        </span><span class="k">Return</span><span class="w"> </span><span class="kt">String</span><span class="p">.</span><span class="n">Format</span><span class="p">(</span><span class="s">&quot;[{0},{1}]&quot;</span><span class="p">,</span><span class="w"> </span><span class="n">nom</span><span class="p">,</span><span class="w"> </span><span class="n">age</span><span class="p">)</span>
+<a id="__codelineno-13-33" name="__codelineno-13-33" href="#__codelineno-13-33"></a><span class="w">    </span><span class="k">End</span><span class="w"> </span><span class="k">Function</span>
+<a id="__codelineno-13-34" name="__codelineno-13-34" href="#__codelineno-13-34"></a>
+<a id="__codelineno-13-35" name="__codelineno-13-35" href="#__codelineno-13-35"></a><span class="w">     </span><span class="c">&#39; метод init</span>
+<a id="__codelineno-13-36" name="__codelineno-13-36" href="#__codelineno-13-36"></a><span class="w">    </span><span class="k">Public</span><span class="w"> </span><span class="k">Sub</span><span class="w"> </span><span class="nf">init</span><span class="p">()</span>
+<a id="__codelineno-13-37" name="__codelineno-13-37" href="#__codelineno-13-37"></a><span class="w">        </span><span class="n">Console</span><span class="p">.</span><span class="n">WriteLine</span><span class="p">(</span><span class="s">&quot;init personne {0}&quot;</span><span class="p">,</span><span class="w"> </span><span class="k">Me</span><span class="p">.</span><span class="n">ToString</span><span class="p">)</span>
+<a id="__codelineno-13-38" name="__codelineno-13-38" href="#__codelineno-13-38"></a><span class="w">    </span><span class="k">End</span><span class="w"> </span><span class="k">Sub</span>
+<a id="__codelineno-13-39" name="__codelineno-13-39" href="#__codelineno-13-39"></a>
+<a id="__codelineno-13-40" name="__codelineno-13-40" href="#__codelineno-13-40"></a><span class="w">     </span><span class="c">&#39; метод close</span>
+<a id="__codelineno-13-41" name="__codelineno-13-41" href="#__codelineno-13-41"></a><span class="w">    </span><span class="k">Public</span><span class="w"> </span><span class="k">Sub</span><span class="w"> </span><span class="nf">close</span><span class="p">()</span>
+<a id="__codelineno-13-42" name="__codelineno-13-42" href="#__codelineno-13-42"></a><span class="w">        </span><span class="n">Console</span><span class="p">.</span><span class="n">WriteLine</span><span class="p">(</span><span class="s">&quot;destroy personne {0}&quot;</span><span class="p">,</span><span class="w"> </span><span class="k">Me</span><span class="p">.</span><span class="n">ToString</span><span class="p">)</span>
+<a id="__codelineno-13-43" name="__codelineno-13-43" href="#__codelineno-13-43"></a><span class="w">    </span><span class="k">End</span><span class="w"> </span><span class="k">Sub</span>
+<a id="__codelineno-13-44" name="__codelineno-13-44" href="#__codelineno-13-44"></a>
+<a id="__codelineno-13-45" name="__codelineno-13-45" href="#__codelineno-13-45"></a><span class="k">End</span><span class="w"> </span><span class="k">Class</span>
+</code></pre></div>
+<p>Тестовий клас знаходиться в [NunitTestPersonne-1.vb]:</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-14-1" name="__codelineno-14-1" href="#__codelineno-14-1"></a><span class="k">Imports</span><span class="w"> </span><span class="nn">System</span>
+<a id="__codelineno-14-2" name="__codelineno-14-2" href="#__codelineno-14-2"></a><span class="k">Imports</span><span class="w"> </span><span class="nn">NUnit.Framework</span>
+<a id="__codelineno-14-3" name="__codelineno-14-3" href="#__codelineno-14-3"></a>
+<a id="__codelineno-14-4" name="__codelineno-14-4" href="#__codelineno-14-4"></a><span class="na">&lt;TestFixture()&gt;</span><span class="w"> </span>_
+<a id="__codelineno-14-5" name="__codelineno-14-5" href="#__codelineno-14-5"></a><span class="w"> </span><span class="k">Public</span><span class="w"> </span><span class="k">Class</span><span class="w"> </span><span class="nc">NunitTestPersonne</span>
+<a id="__codelineno-14-6" name="__codelineno-14-6" href="#__codelineno-14-6"></a>
+<a id="__codelineno-14-7" name="__codelineno-14-7" href="#__codelineno-14-7"></a><span class="w">     </span><span class="c">&#39; тестований об’єкт</span>
+<a id="__codelineno-14-8" name="__codelineno-14-8" href="#__codelineno-14-8"></a><span class="w">    </span><span class="k">Private</span><span class="w"> </span><span class="n">personne1</span><span class="w"> </span><span class="ow">As</span><span class="w"> </span><span class="n">Personne</span>
+<a id="__codelineno-14-9" name="__codelineno-14-9" href="#__codelineno-14-9"></a>
+<a id="__codelineno-14-10" name="__codelineno-14-10" href="#__codelineno-14-10"></a><span class="w">    </span><span class="o">&lt;</span><span class="n">SetUp</span><span class="p">()</span><span class="o">&gt;</span><span class="w"> </span>_
+<a id="__codelineno-14-11" name="__codelineno-14-11" href="#__codelineno-14-11"></a><span class="w">    </span><span class="k">Public</span><span class="w"> </span><span class="k">Sub</span><span class="w"> </span><span class="nf">init</span><span class="p">()</span>
+<a id="__codelineno-14-12" name="__codelineno-14-12" href="#__codelineno-14-12"></a><span class="w">         </span><span class="c">&#39; створюється екземпляр класу «Personne»</span>
+<a id="__codelineno-14-13" name="__codelineno-14-13" href="#__codelineno-14-13"></a><span class="w">        </span><span class="n">personne1</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="k">New</span><span class="w"> </span><span class="n">Personne</span>
+<a id="__codelineno-14-14" name="__codelineno-14-14" href="#__codelineno-14-14"></a><span class="w">         </span><span class="c">&#39; журнал</span>
+<a id="__codelineno-14-15" name="__codelineno-14-15" href="#__codelineno-14-15"></a><span class="w">        </span><span class="n">Console</span><span class="p">.</span><span class="n">WriteLine</span><span class="p">(</span><span class="s">&quot;setup test&quot;</span><span class="p">)</span>
+<a id="__codelineno-14-16" name="__codelineno-14-16" href="#__codelineno-14-16"></a><span class="w">    </span><span class="k">End</span><span class="w"> </span><span class="k">Sub</span>
+<a id="__codelineno-14-17" name="__codelineno-14-17" href="#__codelineno-14-17"></a>
+<a id="__codelineno-14-18" name="__codelineno-14-18" href="#__codelineno-14-18"></a><span class="w">    </span><span class="o">&lt;</span><span class="n">Test</span><span class="p">()</span><span class="o">&gt;</span><span class="w"> </span>_
+<a id="__codelineno-14-19" name="__codelineno-14-19" href="#__codelineno-14-19"></a><span class="w">    </span><span class="k">Public</span><span class="w"> </span><span class="k">Sub</span><span class="w"> </span><span class="nf">demo</span><span class="p">()</span>
+<a id="__codelineno-14-20" name="__codelineno-14-20" href="#__codelineno-14-20"></a><span class="w">         </span><span class="c">&#39; логічний вивід на екран</span>
+<a id="__codelineno-14-21" name="__codelineno-14-21" href="#__codelineno-14-21"></a><span class="w">        </span><span class="n">Console</span><span class="p">.</span><span class="n">WriteLine</span><span class="p">(</span><span class="s">&quot;début test&quot;</span><span class="p">)</span>
+<a id="__codelineno-14-22" name="__codelineno-14-22" href="#__codelineno-14-22"></a><span class="w">         </span><span class="c">&#39; ініціалізація «personne1»</span>
+<a id="__codelineno-14-23" name="__codelineno-14-23" href="#__codelineno-14-23"></a><span class="w">        </span><span class="k">With</span><span class="w"> </span><span class="n">personne1</span>
+<a id="__codelineno-14-24" name="__codelineno-14-24" href="#__codelineno-14-24"></a><span class="w">            </span><span class="p">.</span><span class="n">nom</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">&quot;paul&quot;</span>
+<a id="__codelineno-14-25" name="__codelineno-14-25" href="#__codelineno-14-25"></a><span class="w">            </span><span class="p">.</span><span class="n">age</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">10</span>
+<a id="__codelineno-14-26" name="__codelineno-14-26" href="#__codelineno-14-26"></a><span class="w">        </span><span class="k">End</span><span class="w"> </span><span class="k">With</span>
+<a id="__codelineno-14-27" name="__codelineno-14-27" href="#__codelineno-14-27"></a><span class="w">         </span><span class="c">&#39; тести</span>
+<a id="__codelineno-14-28" name="__codelineno-14-28" href="#__codelineno-14-28"></a><span class="w">        </span><span class="n">Assert</span><span class="p">.</span><span class="n">AreEqual</span><span class="p">(</span><span class="s">&quot;paul&quot;</span><span class="p">,</span><span class="w"> </span><span class="n">personne1</span><span class="p">.</span><span class="n">nom</span><span class="p">)</span>
+<a id="__codelineno-14-29" name="__codelineno-14-29" href="#__codelineno-14-29"></a><span class="w">        </span><span class="n">Assert</span><span class="p">.</span><span class="n">AreEqual</span><span class="p">(</span><span class="mi">10</span><span class="p">,</span><span class="w"> </span><span class="n">personne1</span><span class="p">.</span><span class="n">age</span><span class="p">)</span>
+<a id="__codelineno-14-30" name="__codelineno-14-30" href="#__codelineno-14-30"></a><span class="w">         </span><span class="c">&#39; журнал екрану</span>
+<a id="__codelineno-14-31" name="__codelineno-14-31" href="#__codelineno-14-31"></a><span class="w">        </span><span class="n">Console</span><span class="p">.</span><span class="n">WriteLine</span><span class="p">(</span><span class="s">&quot;fin test&quot;</span><span class="p">)</span>
+<a id="__codelineno-14-32" name="__codelineno-14-32" href="#__codelineno-14-32"></a><span class="w">    </span><span class="k">End</span><span class="w"> </span><span class="k">Sub</span>
+<a id="__codelineno-14-33" name="__codelineno-14-33" href="#__codelineno-14-33"></a>
+<a id="__codelineno-14-34" name="__codelineno-14-34" href="#__codelineno-14-34"></a><span class="w">    </span><span class="o">&lt;</span><span class="n">TearDown</span><span class="p">()</span><span class="o">&gt;</span><span class="w"> </span>_
+<a id="__codelineno-14-35" name="__codelineno-14-35" href="#__codelineno-14-35"></a><span class="w">    </span><span class="k">Public</span><span class="w"> </span><span class="k">Sub</span><span class="w"> </span><span class="nf">destroy</span><span class="p">()</span>
+<a id="__codelineno-14-36" name="__codelineno-14-36" href="#__codelineno-14-36"></a><span class="w">         </span><span class="c">&#39; моніторинг</span>
+<a id="__codelineno-14-37" name="__codelineno-14-37" href="#__codelineno-14-37"></a><span class="w">        </span><span class="n">Console</span><span class="p">.</span><span class="n">WriteLine</span><span class="p">(</span><span class="s">&quot;teardown test&quot;</span><span class="p">)</span>
+<a id="__codelineno-14-38" name="__codelineno-14-38" href="#__codelineno-14-38"></a><span class="w">    </span><span class="k">End</span><span class="w"> </span><span class="k">Sub</span>
+<a id="__codelineno-14-39" name="__codelineno-14-39" href="#__codelineno-14-39"></a>
+<a id="__codelineno-14-40" name="__codelineno-14-40" href="#__codelineno-14-40"></a><span class="k">End</span><span class="w"> </span><span class="k">Class</span>
+</code></pre></div>
+<p>Слід звернути увагу на кілька моментів:</p>
+<ul>
+  <li>методи мають такі атрибути, як &lt;Setup()&gt;, &lt;TearDown()&gt;, ...
+  </li>
+  <li>щоб ці атрибути були розпізнані, необхідно, щоб:
+    <ul>
+      <li>проект повинен посилатися на збірку [nunit.framework.dll]
+      </li>
+      <li>тестовий клас імпортував простір імен [NUnit.Framework]
+      </li>
+    </ul>
+  </li>
+</ul>
+
+<p>Посилання можна створити, клацнувши правою кнопкою миші на [References] у провіднику рішень:</p>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/10000000000000C3000000ACA85DC4E9.png" width="156" height="138" style="display:inline-block; margin:4px;width:4.128cm;height:3.641cm;" class="odt-zoomable" data-zoom-src="images/10000000000000C3000000ACA85DC4E9.png" /></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/10000000000000C10000005E3DA93E5B.png" width="193" height="94" style="display:inline-block; margin:4px;width:5.105cm;height:2.485cm;" class="odt-zoomable" data-zoom-src="images/10000000000000C10000005E3DA93E5B.png" /></td></tr></table>
+
+<p><img src="images/1000000000000232000000A4F106777B.png" width="562" height="164" style="width:14.868cm;height:4.337cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/1000000000000232000000A4F106777B.png" /></p>
+<p>Збірка [nunit.framework.dll] має бути у запропонованому списку, якщо встановлення [Nunit] пройшло успішно. Достатньо двічі клацнути на збірці, щоб додати її до проєкту:</p>
+<p><img src="images/10000000000000C0000000AC52CEBAF8.png" width="192" height="172" style="width:5.078cm;height:4.551cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000000C0000000AC52CEBAF8.png" /></p>
+<p>Після цього тестовий клас [NunitTestPersonne] повинен імпортувати простір імен [NUnit.Framework]:</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-15-1" name="__codelineno-15-1" href="#__codelineno-15-1"></a><span class="k">Imports</span><span class="w"> </span><span class="nn">NUnit.Framework</span>
+</code></pre></div>
+<p>Після цього мають бути розпізнані атрибути тестового класу [NunitTestPersonne].</p>
+<ul>
+  <li>атрибут &lt;Test()&gt; позначає метод, що тестується
+  </li>
+  <li>атрибут &lt;Setup()&gt; позначає метод, який слід виконати перед кожним тестованим методом
+  </li>
+  <li>атрибут &lt;TearDown()&gt; позначає метод, який слід виконати після кожного тестованого методу
+  </li>
+  <li>метод <b>Assert.AreEqual </b>дозволяє перевірити рівність двох entités.Il існує багато інших методів типу <b>Assert.xx</b>.
+  </li>
+  <li>утиліта NUnit зупиняє виконання тестованого методу, щойно метод типу [Assert] завершується з помилкою, і виводить повідомлення про помилку. В іншому випадку вона виводить повідомлення про успішне виконання.
+  </li>
+</ul>
+
+<p>Налаштуємо наш проєкт так, щоб він генерував DLL:</p>
+<p><img src="images/1000000000000130000000CDDB7B18BF.png" width="304" height="205" style="width:8.042cm;height:5.422cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/1000000000000130000000CDDB7B18BF.png" /></p>
+<p>Згенерований файл DLL матиме назву [nunit-demos-1.dll] і за замовчуванням буде розміщений у папці [bin] проекту. Згенеруємо наш проект. У папці [bin] ми отримаємо:</p>
+<p><img src="images/10000000000000810000003D57B3268D.png" width="129" height="61" style="width:3.411cm;height:1.612cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000000810000003D57B3268D.png" /></p>
+<p>Тепер запустимо утиліту для тестування графіки Nunit. Нагадаємо, що вона знаходиться в &lt;Nunit&gt;\bin і називається [nunit-gui.exe]. &lt;Nunit&gt; позначає папку інсталяції [Nunit]. Ми отримуємо такий інтерфейс:</p>
+<p><img src="images/1000000000000245000000A96481ADAD.png" width="465" height="135" style="width:12.3cm;height:3.581cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/1000000000000245000000A96481ADAD.png" /></p>
+<p>Скористаємося пунктом меню [File/Open], щоб завантажити DLL та [nunit-demos-1.dll] з нашого проєкту:</p>
+<p><img src="images/1000000000000366000000A60EB520A5.png" width="680" height="130" style="width:17.995cm;height:3.433cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/1000000000000366000000A60EB520A5.png" /></p>
+<p>[Nunit] здатний автоматично виявляти тестові класи, що містяться у завантаженому файлі DLL. У цьому випадку він знаходить клас [NunitTestPersonne]. Після цього він відображає всі методи класу, що мають атрибут &lt;Test()&gt;. Кнопка [Run] дозволяє запустити тестування вибраного об’єкта. Якщо це клас [NunitTestPersonne], тестуються всі відображені методи. Можна запустити тестування конкретного методу, вибравши його та запустивши його виконання за допомогою [Run]. Запустимо виконання класу:</p>
+<p><img src="images/1000000000000244000000EDF63FB623.png" width="580" height="237" style="width:15.342cm;height:6.271cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/1000000000000244000000EDF63FB623.png" /></p>
+<p>Успішне тестування методу позначається зеленою крапкою поруч із методом у лівому вікні. Неуспішне тестування позначається червоною крапкою.</p>
+<p>Вікно [Console.Out] праворуч показує екранні виводи, що генеруються тестованими методами. Тут ми вирішили простежити хід тесту:</p>
+<div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#__codelineno-16-1">1</a></span>
+<span class="normal"><a href="#__codelineno-16-2">2</a></span>
+<span class="normal"><a href="#__codelineno-16-3">3</a></span>
+<span class="normal"><a href="#__codelineno-16-4">4</a></span></pre></div></td><td class="code"><div><pre><span></span><code><a id="__codelineno-16-1" name="__codelineno-16-1"></a>setup test
+<a id="__codelineno-16-2" name="__codelineno-16-2"></a>début test
+<a id="__codelineno-16-3" name="__codelineno-16-3"></a>fin test
+<a id="__codelineno-16-4" name="__codelineno-16-4"></a>teardown test
+</code></pre></div></td></tr></table></div>
+<ul>
+  <li>у рядку 1 показано, що метод атрибута &lt;Setup()&gt; виконується перед тестом
+  </li>
+  <li>рядки 2–3 генеруються тестованим методом [demo] (див. код вище)
+  </li>
+  <li>рядок 4 показує, що метод атрибуту &lt;TearDown()&gt; виконується після тесту
+  </li>
+</ul>
+
+<p><span id="firebird" name="firebird" class="odt-bookmark-anchor"></span></p>
+<h2 id="35-sgbd-firebird">3.5. <span style="color: #4f81bd"><strong>Де знайти SGBD —</strong> <strong>-версію Firebird?</strong></span></h2>
+<p>Головний сайт Firebird — [http://firebird.sourceforge.net/]. На сторінці завантажень наведено такі посилання (квітень 2005 року):</p>
+<p><img src="images/100000000000029C000001F5CFB40258.png" width="467" height="351" style="width:12.368cm;height:9.28cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000029C000001F5CFB40258.png" /></p>
+<p>Необхідно завантажити такі файли:</p>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div markdown="block">
+<div class="highlight"><pre><span></span><code><a id="__codelineno-17-1" name="__codelineno-17-1" href="#__codelineno-17-1"></a>firebird-win32
+</code></pre></div>
+</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">SGBD для Windows</div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div markdown="block">
+<div class="highlight"><pre><span></span><code><a id="__codelineno-18-1" name="__codelineno-18-1" href="#__codelineno-18-1"></a>firebird-net-provider
+</code></pre></div>
+</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">бібліотеку класів для додатків .NET, яка дозволяє отримати доступ до SGBD без використання драйвера ODBC.</div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div markdown="block">
+<div class="highlight"><pre><span></span><code><a id="__codelineno-19-1" name="__codelineno-19-1" href="#__codelineno-19-1"></a>firebird-ODBC-driver
+</code></pre></div>
+</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">драйвер ODBC для Firebird</div></td></tr></table>
+
+<p>Встановіть ці компоненти. SGBD встановлюється у папку, вміст якої виглядає приблизно так:</p>
+<p><img src="images/100000000000016C000000F954F34DD9.png" width="291" height="199" style="width:7.698cm;height:5.271cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000016C000000F954F34DD9.png" /></p>
+<p>Бінарні файли знаходяться у папці [bin]:</p>
+<p><img src="images/10000000000000980000018EB6B815A2.png" width="107" height="279" style="width:2.819cm;height:7.37cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000000980000018EB6B815A2.png" /></p>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div markdown="block">
+<div class="highlight"><pre><span></span><code><a id="__codelineno-20-1" name="__codelineno-20-1" href="#__codelineno-20-1"></a>fbguard.exe
+</code></pre></div>
+</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">дозволяє запускати/зупиняти SGBD</div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div markdown="block">
+<div class="highlight"><pre><span></span><code><a id="__codelineno-21-1" name="__codelineno-21-1" href="#__codelineno-21-1"></a>isql.exe
+</code></pre></div>
+</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">лінійний клієнт, що дозволяє керувати базами даних</div></td></tr></table>
+
+<p>Слід зазначити, що за замовчуванням адміністратор SGBD називається [SYSDBA], а його пароль — [masterkey]. У [Démarrer] встановлено такі меню:</p>
+<p><img src="images/10000000000000B50000005C44F7E193.png" width="181" height="92" style="width:4.787cm;height:2.432cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000000B50000005C44F7E193.png" /></p>
+<p>Опція [Firebird Guardian] дозволяє запускати/зупиняти SGBD. Після запуску піктограма SGBD залишається на панелі завдань Windows:</p>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/10000000000000340000002BBE55685B.png" width="52" height="43" style="display:inline-block; margin:4px;width:1.376cm;height:1.138cm;" class="odt-zoomable" data-zoom-src="images/10000000000000340000002BBE55685B.png" /></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/10000000000000B1000000517CF578E2.png" width="177" height="81" style="display:inline-block; margin:4px;width:4.681cm;height:2.141cm;" class="odt-zoomable" data-zoom-src="images/10000000000000B1000000517CF578E2.png" /></td></tr></table>
+
+<p>Для створення та роботи з базами даних Firebird за допомогою командного рядка [isql.exe] необхідно ознайомитися з документацією, що входить до комплекту поставки продукту та знаходиться у папці [doc]. Швидшим способом роботи з Firebird є використання графічного клієнта. Таким клієнтом є IB-Expert, описаний у наступному розділі.</p>
+<p><span id="ibexpert" name="ibexpert" class="odt-bookmark-anchor"></span></p>
+<h2 id="36-ib-expert">3.6. <span style="color: #4f81bd"><strong>Де знайти IB-</strong> <strong>Expert?</strong></span></h2>
+<p>Головний сайт Firebird — [http://www.ibexpert.com/]. На сторінці завантажень наведено такі посилання:</p>
+<p><img src="images/10000000000001D0000001AC51C2A46D.png" width="325" height="300" style="width:8.588cm;height:7.929cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000001D0000001AC51C2A46D.png" /></p>
+<p>Виберіть безкоштовну версію [Personal Edition]. Після її завантаження та встановлення у вас з’явиться папка, схожа на таку:</p>
+<p><img src="images/100000000000017200000145CD603301.png" width="259" height="227" style="width:6.847cm;height:6.018cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000017200000145CD603301.png" /></p>
+<p>Виконуваний файл — [ibexpert.exe]. Зазвичай у меню доступний ярлик [Démarrer]:</p>
+<p><img src="images/10000000000001B200000058D089D858.png" width="304" height="62" style="width:8.04cm;height:1.63cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000001B200000058D089D858.png" /></p>
+<p>Після запуску IBExpert відображає таке вікно:</p>
+<p><img src="images/100000000000011C000000C2791DD7B5.png" width="199" height="136" style="width:5.258cm;height:3.59cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000011C000000C2791DD7B5.png" /></p>
+<p>Скористаємося опцією [Database/Create Database] для створення бази даних:</p>
+<p><img src="images/10000000000001F600000143F5D8FF25.png" width="351" height="226" style="width:9.297cm;height:5.98cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000001F600000143F5D8FF25.png" /></p>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div markdown="block">
+<div class="highlight"><pre><span></span><code><a id="__codelineno-22-1" name="__codelineno-22-1" href="#__codelineno-22-1"></a>Server
+</code></pre></div>
+</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">може бути [local] або [remote]. У даному випадку наш сервер знаходиться на тій самій машині, що й [IBExpert]. Тому вибираємо [local]</div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div markdown="block">
+<div class="highlight"><pre><span></span><code><a id="__codelineno-23-1" name="__codelineno-23-1" href="#__codelineno-23-1"></a>Database
+</code></pre></div>
+</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">використовуємо кнопку типу [dossier] у списку, щоб вказати файл бази даних. Firebird зберігає всю базу даних в одному файлі. Це одна з його переваг. Базу даних можна перенести з одного комп’ютера на інший, просто скопіювавши файл. Суфікс [.gdb] додається автоматично.</div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div markdown="block">
+<div class="highlight"><pre><span></span><code><a id="__codelineno-24-1" name="__codelineno-24-1" href="#__codelineno-24-1"></a>Username
+</code></pre></div>
+</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0"><b>SYSDBA </b>— це адміністратор за замовчуванням у поточних дистрибутивах Firebird</div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div markdown="block">
+<div class="highlight"><pre><span></span><code><a id="__codelineno-25-1" name="__codelineno-25-1" href="#__codelineno-25-1"></a>Password
+</code></pre></div>
+</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0"><b>masterkey </b>— це пароль адміністратора SYSDBA для поточних дистрибутивів Firebird</div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div markdown="block">
+<div class="highlight"><pre><span></span><code><a id="__codelineno-26-1" name="__codelineno-26-1" href="#__codelineno-26-1"></a>Dialect
+</code></pre></div>
+</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">діалект SQL, який слід використовувати</div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div markdown="block">
+<div class="highlight"><pre><span></span><code><a id="__codelineno-27-1" name="__codelineno-27-1" href="#__codelineno-27-1"></a>Register Database
+</code></pre></div>
+</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">якщо поле відмічено, IBExpert відобразить посилання на створену базу даних після її створення</div></td></tr></table>
+
+<p>Якщо після натискання кнопки створення [OK] з’явиться таке попередження:</p>
+<p><img src="images/100000000000016100000081ABF4648E.png" width="247" height="90" style="width:6.541cm;height:2.388cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000016100000081ABF4648E.png" /></p>
+<p>це означає, що ви не запустили Firebird. Запустіть його. З’явиться нове вікно:</p>
+<p><img src="images/10000000000002BF00000122360041C0.png" width="492" height="203" style="width:13.018cm;height:5.368cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000002BF00000122360041C0.png" /></p>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div markdown="block">
+<div class="highlight"><pre><span></span><code><a id="__codelineno-28-1" name="__codelineno-28-1" href="#__codelineno-28-1"></a>Server version
+</code></pre></div>
+</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">[IBExpert] здатний обробляти різні SGBD, похідні від Interbase. Виберіть версію Firebird, яку ви встановили</div></td></tr></table>
+
+<p><img src="images/10000000000001E300000044A1D6FA65.png" width="338" height="48" style="width:8.938cm;height:1.258cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000001E300000044A1D6FA65.png" /></p>
+<p>Після підтвердження цього нового вікна за допомогою [Register] ми отримуємо такий результат:</p>
+<p><img src="images/100000000000013A000000D07E511B2E.png" width="251" height="166" style="width:6.638cm;height:4.397cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000013A000000D07E511B2E.png" /></p>
+<p>Щоб отримати доступ до створеної бази даних, достатньо двічі клацнути на її посилання. IBExpert відобразить дерево, що надає доступ до властивостей бази даних:</p>
+<p><img src="images/100000000000013B000000FBEC216B48.png" width="220" height="176" style="width:5.83cm;height:4.65cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000013B000000FBEC216B48.png" /></p>
+<p>Створимо таблицю. Клацніть правою кнопкою миші на [Tables] і виберіть опцію [New Table]. З’явиться вікно налаштування властивостей таблиці:</p>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/10000000000002AF0000013E5FF3F2A6.png" width="344" height="159" style="display:inline-block; margin:4px;width:9.089cm;height:4.207cm;" class="odt-zoomable" data-zoom-src="images/10000000000002AF0000013E5FF3F2A6.png" /></td></tr></table>
+
+<p>Почнемо з того, що дамо таблиці ім’я [ARTICLES], скориставшись полем введення [1]:</p>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/100000000000026400000128D6E782D2.png" width="306" height="148" style="display:inline-block; margin:4px;width:8.096cm;height:3.916cm;" class="odt-zoomable" data-zoom-src="images/100000000000026400000128D6E782D2.png" /></td></tr></table>
+
+<p>Скористаємося полем введення [2], щоб визначити первинний ключ [ID]:</p>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/1000000000000204000000D95F93A60F.png" width="258" height="109" style="display:inline-block; margin:4px;width:6.826cm;height:2.872cm;" class="odt-zoomable" data-zoom-src="images/1000000000000204000000D95F93A60F.png" /></td></tr></table>
+
+<p>Поле можна зробити первинним ключем, двічі клацнувши на полі [PK] (Primary Key) цього поля. Додамо поля за допомогою кнопки [3]:</p>
+<p><img src="images/1000000000000235000000E89CC75685.png" width="452" height="186" style="width:11.957cm;height:4.911cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/1000000000000235000000E89CC75685.png" /></p>
+<p>Доки ми не «скомпілювали» наше визначення, таблиця не створюється. Скористаємося кнопкою [Compile], розташованою вище, щоб завершити визначення таблиці. IBExpert готує запити SQL для створення таблиці та запитує підтвердження:</p>
+<p><img src="images/10000000000001F000000156BF4EB358.png" width="397" height="274" style="width:10.499cm;height:7.241cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000001F000000156BF4EB358.png" /></p>
+<p>Цікаво, що IBExpert відображає запити SQL, які він виконав. Це дозволяє вивчити не тільки мову SQL, але й діалект SQL, який, можливо, є пропрієтарним. Кнопка [Commit] дозволяє підтвердити поточну транзакцію, а [Rollback] — скасувати її. Тут ми підтверджуємо її за допомогою [Commit]. Після цього IBExpert додає створену таблицю до дерева нашої бази даних:</p>
+<p><img src="images/100000000000013C0000010895A3EEDA.png" width="221" height="185" style="width:5.851cm;height:4.89cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000013C0000010895A3EEDA.png" /></p>
+<p>Двічі клацнувши на таблиці, ми отримуємо доступ до її властивостей:</p>
+<p><img src="images/100000000000024E000000C80B48A012.png" width="413" height="140" style="width:10.931cm;height:3.701cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000024E000000C80B48A012.png" /></p>
+<p>Панель [Constraints] дозволяє додати до таблиці нові обмеження цілісності. Відкриємо її:</p>
+<p><img src="images/100000000000029300000059883C8C55.png" width="461" height="62" style="width:12.201cm;height:1.647cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000029300000059883C8C55.png" /></p>
+<p>Тут ми бачимо обмеження первинного ключа, яке ми створили. Можна додати й інші обмеження:</p>
+<ul>
+  <li>зовнішні ключі [Foreign Keys]
+  </li>
+  <li>обмеження цілісності полів [Checks]
+  </li>
+  <li>обмеження унікальності полів [Uniques]
+  </li>
+</ul>
+
+<p>Зазначимо, що:</p>
+<ul>
+  <li>поля [ID, PRIX, STOCKACTUEL, STOKMINIMUM] повинні бути &gt;0
+  </li>
+  <li>поле [NOM] має бути не порожнім та унікальним
+  </li>
+</ul>
+
+<p>Відкриємо панель [Checks] і клацнемо правою кнопкою миші в області визначення обмежень, щоб додати нове обмеження:</p>
+<p><img src="images/1000000000000160000000A5AD45096D.png" width="246" height="116" style="width:6.518cm;height:3.059cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/1000000000000160000000A5AD45096D.png" /></p>
+<p>Визначимо необхідні обмеження:</p>
+<p><img src="images/10000000000000F6000000CC296F6CC5.png" width="197" height="163" style="width:5.211cm;height:4.32cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000000F6000000CC296F6CC5.png" /></p>
+<p>Зверніть увагу, що в обмеженні [NOM&lt;&gt;&#x27;&#x27;] використовуються дві апострофи, а не лапки. Скомпілюємо ці обмеження за допомогою кнопки [Compile] вище:</p>
+<p><img src="images/10000000000001EB000000E85058E006.png" width="343" height="162" style="width:9.088cm;height:4.299cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000001EB000000E85058E006.png" /></p>
+<p>І знову IBExpert демонструє свою навчальну функцію, вказуючи запити SQL, які він виконав. Тепер перейдемо до панелі [Constraints/Uniques], щоб вказати, що ім’я має бути унікальним:</p>
+<p><img src="images/10000000000001C3000000B94989C09B.png" width="316" height="130" style="width:8.348cm;height:3.431cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000001C3000000B94989C09B.png" /></p>
+<p>Визначимо обмеження:</p>
+<p><img src="images/100000000000018B0000008A85D0443A.png" width="276" height="97" style="width:7.31cm;height:2.558cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000018B0000008A85D0443A.png" /></p>
+<p>Скомпілюємо його. Після цього відкриємо панель [DDL] таблиці [ARTICLES]: </p>
+<p><img src="images/1000000000000235000000587021FF84.png" width="452" height="70" style="width:11.957cm;height:1.857cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/1000000000000235000000587021FF84.png" /></p>
+<p>Вона видає код SQL для генерації таблиці з усіма її обмеженнями. Цей код можна зберегти у скрипті, щоб виконати його пізніше:</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-29-1" name="__codelineno-29-1" href="#__codelineno-29-1"></a><span class="k">SET</span><span class="w"> </span><span class="k">SQL</span><span class="w"> </span><span class="n">DIALECT</span><span class="w"> </span><span class="mi">3</span><span class="p">;</span>
+<a id="__codelineno-29-2" name="__codelineno-29-2" href="#__codelineno-29-2"></a><span class="k">SET</span><span class="w"> </span><span class="k">NAMES</span><span class="w"> </span><span class="k">NONE</span><span class="p">;</span>
+<a id="__codelineno-29-3" name="__codelineno-29-3" href="#__codelineno-29-3"></a><span class="k">CREATE</span><span class="w"> </span><span class="k">TABLE</span><span class="w"> </span><span class="n">ARTICLES</span><span class="w"> </span><span class="p">(</span>
+<a id="__codelineno-29-4" name="__codelineno-29-4" href="#__codelineno-29-4"></a><span class="w">    </span><span class="n">ID</span><span class="w">            </span><span class="nb">INTEGER</span><span class="w"> </span><span class="k">NOT</span><span class="w"> </span><span class="k">NULL</span><span class="p">,</span>
+<a id="__codelineno-29-5" name="__codelineno-29-5" href="#__codelineno-29-5"></a><span class="w">    </span><span class="n">NOM</span><span class="w">           </span><span class="nb">VARCHAR</span><span class="p">(</span><span class="mi">20</span><span class="p">)</span><span class="w"> </span><span class="k">NOT</span><span class="w"> </span><span class="k">NULL</span><span class="p">,</span>
+<a id="__codelineno-29-6" name="__codelineno-29-6" href="#__codelineno-29-6"></a><span class="w">    </span><span class="n">PRIX</span><span class="w">          </span><span class="n">DOUBLE</span><span class="w"> </span><span class="k">PRECISION</span><span class="w"> </span><span class="k">NOT</span><span class="w"> </span><span class="k">NULL</span><span class="p">,</span>
+<a id="__codelineno-29-7" name="__codelineno-29-7" href="#__codelineno-29-7"></a><span class="w">    </span><span class="n">STOCKACTUEL</span><span class="w">   </span><span class="nb">INTEGER</span><span class="w"> </span><span class="k">NOT</span><span class="w"> </span><span class="k">NULL</span><span class="p">,</span>
+<a id="__codelineno-29-8" name="__codelineno-29-8" href="#__codelineno-29-8"></a><span class="w">    </span><span class="n">STOCKMINIMUM</span><span class="w">  </span><span class="nb">INTEGER</span><span class="w"> </span><span class="k">NOT</span><span class="w"> </span><span class="k">NULL</span>
+<a id="__codelineno-29-9" name="__codelineno-29-9" href="#__codelineno-29-9"></a><span class="p">);</span>
+<a id="__codelineno-29-10" name="__codelineno-29-10" href="#__codelineno-29-10"></a><span class="k">ALTER</span><span class="w"> </span><span class="k">TABLE</span><span class="w"> </span><span class="n">ARTICLES</span><span class="w"> </span><span class="k">ADD</span><span class="w"> </span><span class="k">CONSTRAINT</span><span class="w"> </span><span class="n">CHK_ID</span><span class="w"> </span><span class="k">check</span><span class="w"> </span><span class="p">(</span><span class="n">ID</span><span class="o">&gt;</span><span class="mi">0</span><span class="p">);</span>
+<a id="__codelineno-29-11" name="__codelineno-29-11" href="#__codelineno-29-11"></a><span class="k">ALTER</span><span class="w"> </span><span class="k">TABLE</span><span class="w"> </span><span class="n">ARTICLES</span><span class="w"> </span><span class="k">ADD</span><span class="w"> </span><span class="k">CONSTRAINT</span><span class="w"> </span><span class="n">CHK_PRIX</span><span class="w"> </span><span class="k">check</span><span class="w"> </span><span class="p">(</span><span class="n">PRIX</span><span class="o">&gt;</span><span class="mi">0</span><span class="p">);</span>
+<a id="__codelineno-29-12" name="__codelineno-29-12" href="#__codelineno-29-12"></a><span class="k">ALTER</span><span class="w"> </span><span class="k">TABLE</span><span class="w"> </span><span class="n">ARTICLES</span><span class="w"> </span><span class="k">ADD</span><span class="w"> </span><span class="k">CONSTRAINT</span><span class="w"> </span><span class="n">CHK_STOCKACTUEL</span><span class="w"> </span><span class="k">check</span><span class="w"> </span><span class="p">(</span><span class="n">STOCKACTUEL</span><span class="o">&gt;</span><span class="mi">0</span><span class="p">);</span>
+<a id="__codelineno-29-13" name="__codelineno-29-13" href="#__codelineno-29-13"></a><span class="k">ALTER</span><span class="w"> </span><span class="k">TABLE</span><span class="w"> </span><span class="n">ARTICLES</span><span class="w"> </span><span class="k">ADD</span><span class="w"> </span><span class="k">CONSTRAINT</span><span class="w"> </span><span class="n">CHK_STOCKMINIMUM</span><span class="w"> </span><span class="k">check</span><span class="w"> </span><span class="p">(</span><span class="n">STOCKMINIMUM</span><span class="o">&gt;</span><span class="mi">0</span><span class="p">);</span>
+<a id="__codelineno-29-14" name="__codelineno-29-14" href="#__codelineno-29-14"></a><span class="k">ALTER</span><span class="w"> </span><span class="k">TABLE</span><span class="w"> </span><span class="n">ARTICLES</span><span class="w"> </span><span class="k">ADD</span><span class="w"> </span><span class="k">CONSTRAINT</span><span class="w"> </span><span class="n">CHK_NOM</span><span class="w"> </span><span class="k">check</span><span class="w"> </span><span class="p">(</span><span class="n">NOM</span><span class="o">&lt;&gt;</span><span class="s1">&#39;&#39;</span><span class="p">);</span>
+<a id="__codelineno-29-15" name="__codelineno-29-15" href="#__codelineno-29-15"></a><span class="k">ALTER</span><span class="w"> </span><span class="k">TABLE</span><span class="w"> </span><span class="n">ARTICLES</span><span class="w"> </span><span class="k">ADD</span><span class="w"> </span><span class="k">CONSTRAINT</span><span class="w"> </span><span class="n">UNQ_NOM</span><span class="w"> </span><span class="k">UNIQUE</span><span class="w"> </span><span class="p">(</span><span class="n">NOM</span><span class="p">);</span>
+<a id="__codelineno-29-16" name="__codelineno-29-16" href="#__codelineno-29-16"></a><span class="k">ALTER</span><span class="w"> </span><span class="k">TABLE</span><span class="w"> </span><span class="n">ARTICLES</span><span class="w"> </span><span class="k">ADD</span><span class="w"> </span><span class="k">CONSTRAINT</span><span class="w"> </span><span class="n">PK_ARTICLES</span><span class="w"> </span><span class="k">PRIMARY</span><span class="w"> </span><span class="k">KEY</span><span class="w"> </span><span class="p">(</span><span class="n">ID</span><span class="p">);</span>
+</code></pre></div>
+<p>Тепер настав час внести дані в таблицю [ARTICLES]. Для цього скористаємося її панеллю [Data]:</p>
+<p><img src="images/10000000000001CC0000009C5D747458.png" width="318" height="113" style="width:8.408cm;height:2.977cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000001CC0000009C5D747458.png" /></p>
+<p>Дані вводяться подвійним клацанням миші на полях введення кожного рядка таблиці. Новий рядок додається за допомогою кнопки [+], а рядок видаляється за допомогою кнопки [-]. Ці операції виконуються в рамках транзакції, яка підтверджується натисканням кнопки [Commit Transaction]. Без такого підтвердження дані будуть втрачені.</p>
+<p>IBExpert дозволяє відправляти запити SQL за допомогою опції [Tools/SQL Editor] або [F12]. У цьому випадку відкривається доступ до розширеного редактора запитів SQL, за допомогою якого можна відтворювати запити. Вони зберігаються в пам’яті, що дає змогу повернутися до запиту, який вже було відтворено. Ось приклад:</p>
+<p><img src="images/10000000000001A40000007268367E9D.png" width="313" height="82" style="width:8.28cm;height:2.17cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000001A40000007268367E9D.png" /></p>
+<p>Виконуємо запит SQL за допомогою кнопки [Execute], розташованої вище. Отримуємо такий результат:</p>
+<p><img src="images/100000000000017300000062A2B8745F.png" width="297" height="78" style="width:7.848cm;height:2.071cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000017300000062A2B8745F.png" /></p>
+<p>На цьому ми завершимо наші демонстрації. Комбінація IBExpert-Firebird чудово підходить для вивчення баз даних.</p>
+<p><span id="odbcfirebird" name="odbcfirebird" class="odt-bookmark-anchor"></span></p>
+<h2 id="37-odbc-firebird">3.7. <span style="color: #4f81bd"><strong>Встановлення та використання драйвера</strong> <strong>ODBC для [Firebird]</strong></span></h2>
+<h2 id="38">3.8. <span style="color: #4f81bd">Встановлення драйвера</span></h2>
+<p>Посилання [firebird-odbc-provider] на сторінці завантажень [Firebird] (параграф<a href="#firebird"><u><span style="color: #0563c1"> 3.5</span></u></a>) надає доступ до драйвера ODBC. Після його встановлення він з’являється у списку встановлених драйверів ODBC.</p>
+<h2 id="39-odbc">3.9. <span style="color: #4f81bd">Створити джерело ODBC</span></h2>
+<ul>
+  <li>запустіть утиліту [Démarrer -&gt; Paramètres -&gt; Outil de configuration -&gt; Outils d&#x27;administration -&gt; Sources de données ODBC]:
+  </li>
+</ul>
+
+<p><img src="images/10000000000002300000004F5D5AC060.png" width="392" height="55" style="width:10.368cm;height:1.461cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000002300000004F5D5AC060.png" /></p>
+<ul>
+  <li>з’явиться таке вікно:
+  </li>
+</ul>
+
+<p><img src="images/10000000000001C9000000A624EE6794.png" width="320" height="116" style="width:8.46cm;height:3.067cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000001C9000000A624EE6794.png" /></p>
+<ul>
+  <li>додамо [Add] — нове джерело системних даних (панель [System DSN]), яке пов’яжемо з базою даних Firebird, яку ми створили в попередньому розділі:
+  </li>
+</ul>
+
+<p><img src="images/10000000000001C0000000908EA3F24F.png" width="314" height="101" style="width:8.301cm;height:2.671cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000001C0000000908EA3F24F.png" /></p>
+<ul>
+  <li>Спочатку нам потрібно вказати драйвер ODBC, який буде використовуватися. Вище ми обираємо драйвер для Firebird, а потім виконуємо [Terminer]. Після цього запускається майстер драйвера ODBC для Firebird:
+  </li>
+</ul>
+
+<p><img src="images/10000000000001680000015EDB63A521.png" width="252" height="245" style="width:6.668cm;height:6.481cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000001680000015EDB63A521.png" /></p>
+<ul>
+  <li>заповнюємо різні поля:
+  </li>
+</ul>
+
+<p><img src="images/1000000000000166000000EB91DB777F.png" width="251" height="164" style="width:6.629cm;height:4.35cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/1000000000000166000000EB91DB777F.png" /></p>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div markdown="block">
+<div class="highlight"><pre><span></span><code><a id="__codelineno-30-1" name="__codelineno-30-1" href="#__codelineno-30-1"></a>DSN [demo-odbc-firebird]
+</code></pre></div>
+</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">ім&#x27;я DSN джерела ODBC — може бути будь-яким</div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div markdown="block">
+<div class="highlight"><pre><span></span><code><a id="__codelineno-31-1" name="__codelineno-31-1" href="#__codelineno-31-1"></a>Database [D:\..\DBARTICLES.GDB]
+</code></pre></div>
+</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">ім’я файлу Firebird BD, який потрібно обробити — використовуйте [Browse] для позначення відповідного файлу .gbd</div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div markdown="block">
+<div class="highlight"><pre><span></span><code><a id="__codelineno-32-1" name="__codelineno-32-1" href="#__codelineno-32-1"></a>Database Account [SYSDBA]
+</code></pre></div>
+</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">ідентифікатор, який слід використовувати для підключення до бази даних</div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div markdown="block">
+<div class="highlight"><pre><span></span><code><a id="__codelineno-33-1" name="__codelineno-33-1" href="#__codelineno-33-1"></a>Password [masterkey]
+</code></pre></div>
+</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">пароль, пов&#x27;язаний із цим ідентифікатором</div></td></tr></table>
+
+<p>Кнопка [Test connection] дозволяє перевірити правильність введених даних. Перед її використанням запустіть SGBD [Firebird]:</p>
+<p><img src="images/100000000000010E000000715EB8CF57.png" width="189" height="79" style="width:5.001cm;height:2.088cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000010E000000715EB8CF57.png" /></p>
+<ul>
+  <li>підтвердіть роботу майстра ODBC, виконавши [OK] стільки разів, скільки потрібно
+  </li>
+</ul>
+
+<p><span id="testersourceodbc" name="testersourceodbc" class="odt-bookmark-anchor"></span></p>
+<h2 id="310-odbc">3.10. <span style="color: #4f81bd">Перевірте джерело ODBC</span></h2>
+<p>Існує кілька способів перевірки правильної роботи джерела ODBC. Тут ми скористаємося Excel:</p>
+<p><img src="images/10000000000002FE0000011C4766F8B1.png" width="536" height="199" style="width:14.189cm;height:5.258cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000002FE0000011C4766F8B1.png" /></p>
+<ul>
+  <li>скористаємося наведеною вище опцією [Données -&gt; Données externes -&gt; Créer une requête]. З’явиться перше вікно майстра налаштування джерела даних. У панелі [Bases de données] перелічено джерела ODBC, які наразі налаштовані на комп’ютері:
+  </li>
+</ul>
+
+<p><img src="images/10000000000001C40000008759047E8D.png" width="362" height="108" style="width:9.571cm;height:2.858cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000001C40000008759047E8D.png" /></p>
+<ul>
+  <li>виберемо джерело ODBC [odbc-firebird-articles], яке ми щойно створили, і перейдемо до наступного кроку за допомогою [OK]:
+  </li>
+</ul>
+
+<p><img src="images/10000000000001A8000000BBB5B02067.png" width="297" height="131" style="width:7.848cm;height:3.461cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000001A8000000BBB5B02067.png" /></p>
+<ul>
+  <li>у цьому вікні перелічено таблиці та стовпці, доступні у джерелі ODBC. Ми беремо всю таблицю:
+  </li>
+</ul>
+
+<p><img src="images/10000000000001A1000000A4D05B6723.png" width="292" height="115" style="width:7.721cm;height:3.037cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000001A1000000A4D05B6723.png" /></p>
+<ul>
+  <li>перейдемо до наступного кроку з [Suivant]:
+  </li>
+</ul>
+
+<p><img src="images/10000000000001A9000000A390F267F9.png" width="297" height="114" style="width:7.869cm;height:3.02cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000001A9000000A390F267F9.png" /></p>
+<ul>
+  <li>Цей крок дозволяє нам відфільтрувати дані. Тут ми нічого не фільтруємо і переходимо до наступного кроку:
+  </li>
+</ul>
+
+<p><img src="images/10000000000001760000008A11A9838F.png" width="262" height="97" style="width:6.929cm;height:2.558cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000001760000008A11A9838F.png" /></p>
+<ul>
+  <li>Цей крок дозволяє нам сортувати дані. Ми цього не робимо і переходимо до наступного кроку:
+  </li>
+</ul>
+
+<p><img src="images/10000000000001F10000009660A83120.png" width="348" height="105" style="width:9.199cm;height:2.778cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000001F10000009660A83120.png" /></p>
+<ul>
+  <li>на останньому етапі нас запитують, що ми хочемо зробити з даними. Тут ми переносимо їх до Excel:
+  </li>
+</ul>
+
+<p><img src="images/1000000000000174000000A73256E8B1.png" width="260" height="117" style="width:6.89cm;height:3.089cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/1000000000000174000000A73256E8B1.png" /></p>
+<ul>
+  <li>Тут Excel запитує, куди ми хочемо помістити отримані дані. Ми розміщуємо їх у активному аркуші, починаючи з комірки A1. Після цього дані з’являються в аркуші Excel:
+  </li>
+</ul>
+
+<p><img src="images/1000000000000163000000569C910E63.png" width="284" height="69" style="width:7.511cm;height:1.819cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/1000000000000163000000569C910E63.png" /></p>
+<p>Існують й інші способи перевірки дійсності джерела ODBC. Наприклад, можна скористатися безкоштовним пакетом OpenOffice, доступним на URL [http://www.openoffice.org]. Ось приклад із текстом OpenOffice:</p>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/1000000000000194000000A116CB2AF7.png" width="283" height="113" style="display:inline-block; margin:4px;width:7.481cm;height:2.977cm;" class="odt-zoomable" data-zoom-src="images/1000000000000194000000A116CB2AF7.png" /></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/100000000000015400000082E88D5673.png" width="238" height="91" style="display:inline-block; margin:4px;width:6.301cm;height:2.408cm;" class="odt-zoomable" data-zoom-src="images/100000000000015400000082E88D5673.png" /></td></tr></table>
+
+<ul>
+  <li>іконка зліва у вікні OpenOffice надає доступ до джерел даних. Інтерфейс змінюється, з’являється область управління джерелами даних:
+  </li>
+</ul>
+
+<p><img src="images/1000000000000117000000D40479A691.png" width="195" height="148" style="width:5.158cm;height:3.928cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/1000000000000117000000D40479A691.png" /></p>
+<ul>
+  <li>Одне джерело даних вже попередньо визначено — це джерело [Bibliography]. Клацнувши правою кнопкою миші на області джерел даних, можна створити нове джерело за допомогою опції [Gérer les sources de données]:
+  </li>
+</ul>
+
+<p><img src="images/100000000000011F0000009AA3A7F501.png" width="201" height="108" style="width:5.308cm;height:2.849cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000011F0000009AA3A7F501.png" /></p>
+<ul>
+  <li>Майстер [Gestion des sources de données] дозволяє створювати джерела даних. Клацнувши правою кнопкою миші на області джерел даних, можна створити нове джерело за допомогою опції [Nouvelle source de données]: 
+  </li>
+</ul>
+
+<p><img src="images/100000000000021400000095EE775B91.png" width="372" height="104" style="width:9.85cm;height:2.759cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000021400000095EE775B91.png" /></p>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div markdown="block">
+<div class="highlight"><pre><span></span><code><a id="__codelineno-34-1" name="__codelineno-34-1" href="#__codelineno-34-1"></a>Nom [odbc-firebird-articles]
+</code></pre></div>
+</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">будь-яка назва. Тут ми використали назву джерела ODBC</div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div markdown="block">
+<div class="highlight"><pre><span></span><code><a id="__codelineno-35-1" name="__codelineno-35-1" href="#__codelineno-35-1"></a>Type de BD [odbc]
+</code></pre></div>
+</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">OpenOffice підтримує різні типи BD через JDBC, ODBC або безпосередньо (MySQL, Dbase, ...). Для нашого прикладу потрібно вибрати ODBC</div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div markdown="block">
+<div class="highlight"><pre><span></span><code><a id="__codelineno-36-1" name="__codelineno-36-1" href="#__codelineno-36-1"></a>URL de la source de données
+</code></pre></div>
+</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">кнопка праворуч від поля введення надає доступ до списку джерел ODBC на комп’ютері. Вибираємо джерело [odbc-firebird-articles]</div></td></tr></table>
+
+<ul>
+  <li>переходимо до панелі [ODBC], щоб вказати там користувача, під ім’ям якого відбуватиметься підключення:
+  </li>
+</ul>
+
+<p><img src="images/100000000000015200000063E39E08E9.png" width="270" height="79" style="width:7.151cm;height:2.101cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000015200000063E39E08E9.png" /></p>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div markdown="block">
+<div class="highlight"><pre><span></span><code><a id="__codelineno-37-1" name="__codelineno-37-1" href="#__codelineno-37-1"></a>Nom d&#39;utilisateur [sysdba]
+</code></pre></div>
+</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">власник джерела ODBC</div></td></tr></table>
+
+<ul>
+  <li>переходимо до панелі [Tables]. Запитується пароль. Тут це [masterkey]:
+  </li>
+</ul>
+
+<p><img src="images/1000000000000219000000AE62FFF4E4.png" width="376" height="122" style="width:9.94cm;height:3.221cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/1000000000000219000000AE62FFF4E4.png" /></p>
+<ul>
+  <li>виконуємо [OK]. Після цього відображається список таблиць джерела ODBC:
+  </li>
+</ul>
+
+<p><img src="images/100000000000010D0000008F52BA0B8E.png" width="188" height="100" style="width:4.978cm;height:2.648cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000010D0000008F52BA0B8E.png" /></p>
+<ul>
+  <li>можна визначити таблиці, які будуть відображатися в документі [OpenOffice]. Тут ми обираємо таблицю [ARTICLES] і отримуємо [OK]. Визначення джерела даних завершено. Воно з’являється у списку джерел даних активного документа:
+  </li>
+</ul>
+
+<p><img src="images/100000000000029D000000E23B22A499.png" width="468" height="158" style="width:12.39cm;height:4.187cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000029D000000E23B22A499.png" /></p>
+<ul>
+  <li>за допомогою миші можна перетягнути таблицю [ARTICLES], що знаходиться вище, у текст [OpenOffice]:
+  </li>
+</ul>
+
+<p><img src="images/1000000000000320000000C705CCDBD0.png" width="560" height="139" style="width:14.81cm;height:3.678cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/1000000000000320000000C705CCDBD0.png" /></p>
+<h2 id="311-odbc-firebird">3.11. <span style="color: #4f81bd">Рядок підключення джерела ODBC Firebird</span></h2>
+<ul>
+  <li>запустіть Visual Studio та відкрийте оглядач серверів [Affichage/Explorateur de serveurs]:
+  </li>
+</ul>
+
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/10000000000000B20000006D4A42F95B.png" width="142" height="87" style="display:inline-block; margin:4px;width:3.768cm;height:2.311cm;" class="odt-zoomable" data-zoom-src="images/10000000000000B20000006D4A42F95B.png" /></td></tr></table>
+
+<ul>
+  <li>клацніть правою кнопкою миші на [Connexion de données] і виберіть опцію [Ajouter une connexion]:
+  </li>
+</ul>
+
+<p><img src="images/1000000000000168000001035D178B7C.png" width="252" height="181" style="width:6.668cm;height:4.8cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/1000000000000168000001035D178B7C.png" /></p>
+<ul>
+  <li>у панелі [Provider] вкажіть, що ви хочете використовувати джерело ODBC (див. вище), а потім перейдіть до панелі [Connection]:
+  </li>
+</ul>
+
+<p><img src="images/100000000000016E000001C9EB0998F9.png" width="256" height="320" style="width:6.779cm;height:8.46cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000016E000001C9EB0998F9.png" /></p>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div markdown="block">
+<div class="highlight"><pre><span></span><code><a id="__codelineno-38-1" name="__codelineno-38-1" href="#__codelineno-38-1"></a>Use data source name
+<a id="__codelineno-38-2" name="__codelineno-38-2" href="#__codelineno-38-2"></a>[demo-odbc-firebird]
+</code></pre></div>
+</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">виберіть джерело ODBC у списку. Повинно з’явитися щойно створене джерело. За потреби скористайтеся [Refresh], щоб оновити список джерел ODBC.</div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div markdown="block">
+<div class="highlight"><pre><span></span><code><a id="__codelineno-39-1" name="__codelineno-39-1" href="#__codelineno-39-1"></a>User name [SYSDBA]
+</code></pre></div>
+</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">ідентифікатор, який слід використовувати для входу в базу даних</div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div markdown="block">
+<div class="highlight"><pre><span></span><code><a id="__codelineno-40-1" name="__codelineno-40-1" href="#__codelineno-40-1"></a>Password [masterkey]
+</code></pre></div>
+</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">пароль, пов’язаний із цим ідентифікатором</div></td></tr></table>
+
+<p>Тут також кнопка [Test Connection] дозволяє перевірити правильність даних:</p>
+<p><img src="images/100000000000010A000000CD8CF876FC.png" width="186" height="144" style="width:4.928cm;height:3.798cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000010A000000CD8CF876FC.png" /></p>
+<ul>
+  <li>підтвердіть роботу майстра за допомогою [OK]. Після цього джерело даних з’явиться у вікні [Explorateur de serveurs] у Visual Studio:
+  </li>
+</ul>
+
+<p><img src="images/1000000000000197000000DD59369B0A.png" width="285" height="155" style="width:7.541cm;height:4.089cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/1000000000000197000000DD59369B0A.png" /></p>
+<ul>
+  <li>двічі клацнувши на таблиці [ARTICLES], можна отримати доступ до даних таблиці:
+  </li>
+</ul>
+
+<p><img src="images/100000000000012500000058591CC2CE.png" width="205" height="62" style="width:5.419cm;height:1.63cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000012500000058591CC2CE.png" /></p>
+<ul>
+  <li>якщо клацнути правою кнопкою миші на посилання [Firebird Server D:\temp\... ] і вибрати опцію [Propriétés], можна отримати доступ до властивостей з’єднання:
+  </li>
+</ul>
+
+<p><img src="images/1000000000000285000000C60B9891CD.png" width="516" height="158" style="width:13.651cm;height:4.187cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/1000000000000285000000C60B9891CD.png" /></p>
+<ul>
+  <li>рядок з&#x27;єднання [ConnectString] — це важлива властивість, яку варто знати, оскільки код .NET потребує її для встановлення з&#x27;єднання з базою даних. У цьому випадку цей рядок з&#x27;єднання має вигляд:
+  </li>
+</ul>
+
+<div class="highlight"><pre><span></span><code><a id="__codelineno-41-1" name="__codelineno-41-1" href="#__codelineno-41-1"></a>Provider=MSDASQL.1;Persist Security Info=False;User ID=SYSDBA;Data Source=demo-odbc-firebird;Extended Properties=&quot;DSN=demo-odbc-firebird;Driver=Firebird/InterBase(r) driver;Dbname=D:\temp\07-04-05\firebird\DBARTICLES.GDB;CHARSET=NONE;UID=SYSDBA&quot;
+</code></pre></div>
+<p>Багато елементів цього рядка підключення мають значення за замовчуванням. Можна обмежитися таким рядком підключення:</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-42-1" name="__codelineno-42-1" href="#__codelineno-42-1"></a>&quot;DSN=demo-odbc-firebird;UID=SYSDBA;PASSWORD=masterkey&quot;
+</code></pre></div>
+<p>На цьому завершується наш огляд драйвера ODBC від [Firebird].</p>
+<p><span id="msde" name="msde" class="odt-bookmark-anchor"></span></p>
+<h2 id="312-sgbd-msde">3.12. <span style="color: #4f81bd"><strong>Де знайти SGBD</strong> <strong>MSDE?</strong></span></h2>
+<p>MSDE — це безкоштовна версія сервера SGBD SQL від Microsoft. Її можна знайти за посиланням URL [http://www.microsoft.com/sql/msde/downloads/download.asp]:</p>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/10000000000002C8000000C109EFB01D.png" width="498" height="135" style="display:inline-block; margin:4px;width:13.189cm;height:3.568cm;" class="odt-zoomable" data-zoom-src="images/10000000000002C8000000C109EFB01D.png" /></td></tr></table>
+
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/1000000000000161000000C7700E9721.png" width="247" height="139" style="display:inline-block; margin:4px;width:6.541cm;height:3.678cm;" class="odt-zoomable" data-zoom-src="images/1000000000000161000000C7700E9721.png" /></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/100000000000025600000098A4B9FD09.png" width="340" height="86" style="display:inline-block; margin:4px;width:8.998cm;height:2.284cm;" class="odt-zoomable" data-zoom-src="images/100000000000025600000098A4B9FD09.png" /></td></tr></table>
+
+<p>Завантажте інсталяційний файл, а потім встановіть SGBD, двічі клацнувши на завантаженому виконуваному файлі. З’явиться вікно з запитом про папку для інсталяції. Назва папки може ввести в оману. Це тимчасова папка, яку згодом можна видалити:</p>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/10000000000001B8000000B100EC0926.png" width="352" height="142" style="display:inline-block; margin:4px;width:9.31cm;height:3.748cm;" class="odt-zoomable" data-zoom-src="images/10000000000001B8000000B100EC0926.png" /></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/10000000000000A3000000BA96EC0075.png" width="130" height="149" style="display:inline-block; margin:4px;width:3.448cm;height:3.941cm;" class="odt-zoomable" data-zoom-src="images/10000000000000A3000000BA96EC0075.png" /></td></tr></table>
+
+<p>Уважно прочитайте файл [ReadmeMSDE2000A.htm]. Інсталятор — це файл [setup.exe], зазначений вище. Він запускається з командного рядка, щоб можна було передати йому параметри. Основні параметри такі:</p>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div markdown="block">
+<div class="highlight"><pre><span></span><code><a id="__codelineno-43-1" name="__codelineno-43-1" href="#__codelineno-43-1"></a>Paramètre
+</code></pre></div>
+</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0"><b>Опис</b></div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div class="odt-code-rich" data-linenums="false" style="counter-reset: odtline 0;"><pre><code class="language-text">
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="font-weight:bold">SAPWD=&quot;</span><span style="font-style:italic">MotDePasseRenforcé</span><span style="font-weight:bold">&quot;</span></span></span>
+</code></pre></div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">Вказує посилений пароль, який слід призначити для облікового запису адміністратора <b>«sa</b>».</div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div class="odt-code-rich" data-linenums="false" style="counter-reset: odtline 0;"><pre><code class="language-text">
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="font-weight:bold">INSTANCENAME=&quot;</span><span style="font-style:italic">NomInstance</span><span style="font-weight:bold">&quot;</span></span></span>
+</code></pre></div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">Визначає ім&#x27;я екземпляра. Якщо <b>INSTANCENAME </b>не вказано, програма встановлення встановлює екземпляр за замовчуванням.</div></td></tr></table>
+
+<p>Інші параметри, які часто використовуються для налаштування інсталяції:</p>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div markdown="block">
+<div class="highlight"><pre><span></span><code><a id="__codelineno-44-1" name="__codelineno-44-1" href="#__codelineno-44-1"></a>Paramètre
+</code></pre></div>
+</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0"><b>Опис</b></div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div class="odt-code-rich" data-linenums="false" style="counter-reset: odtline 0;"><pre><code class="language-text">
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="font-weight:bold">DISABLENETWORKPROTOCOLS=</span><span style="font-style:italic">n</span></span></span>
+</code></pre></div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">Вказує, чи буде екземпляр приймати мережеві з’єднання від програм, що виконуються на інших комп’ютерах. За замовчуванням або якщо вказати <b>DISABLENTWORKPROTOCOL=1</b>, програма встановлення налаштовує екземпляр так, щоб він відхиляв мережеві з’єднання. Вкажіть <b>DISABLENETWORKPROTOCOLS=0, </b>щоб увімкнути мережеві з’єднання.</div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div markdown="block">
+<div class="highlight"><pre><span></span><code><a id="__codelineno-45-1" name="__codelineno-45-1" href="#__codelineno-45-1"></a>SECURITYMODE=SQL
+</code></pre></div>
+</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">Вказує, що екземпляр має бути встановлений у змішаному режимі, тобто екземпляр підтримує аутентифікацію Windows та аутентифікацію SQL для підключень</div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div class="odt-code-rich" data-linenums="false" style="counter-reset: odtline 0;"><pre><code class="language-text">
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="font-weight:bold">DATADIR=&quot;</span><span style="font-style:italic">chemin_dossier_données</span><span style="font-weight:bold">&quot;</span></span></span>
+</code></pre></div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">Вказує папку, в яку інсталятор встановлює системні бази даних, журнали помилок та інсталяційні скрипти. Значення, вказане для <i>chemin_dossier_données, </i>має закінчуватися зворотним слешем (\). Для екземпляра за замовчуванням інсталятор додає MSSQL\ до вказаного значення. Для іменованого екземпляра інсталятор додає MSSQL$NomInstance\, де <i>NomInstance </i>— це значення, вказане за допомогою параметра <b>INSTANCENAME</b>. Програма встановлення створює три папки у вказаному місці: папку «Data», папку «Log» та папку «Script».</div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div class="odt-code-rich" data-linenums="false" style="counter-reset: odtline 0;"><pre><code class="language-text">
+<span class="odt-code-line"><span class="odt-code-line-content"><span style="font-weight:bold">TARGETDIR=&quot;</span><span style="font-style:italic">chemin_dossier_exécutables</span><span style="font-weight:bold">&quot;</span></span></span>
+</code></pre></div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">Вказує папку, у яку інсталятор встановлює виконувані файли MSDE 2000. Значення, вказане для <i>chemin_dossier_exécutables, </i>має закінчуватися зворотним косою рискою (\). Для екземпляра за замовчуванням інсталятор додає MSSQL\Binn до вказаного значення. Для іменованого екземпляра інсталятор додає MSSQL$NomInstance\Binn, де <i>NomInstance </i>— це значення, вказане за допомогою параметра <b>INSTANCENAME</b>.</div></td></tr></table>
+
+<p>Ознайомившись із наведеними вище рекомендаціями щодо встановлення, перейдіть до папки, куди було розпаковано інсталяційні файли, і виконайте наступну команду DOS (використання SGBD без підключення до мережі):</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-46-1" name="__codelineno-46-1" href="#__codelineno-46-1"></a>dos&gt;setup INSTANCENAME=&quot;MSDE140405&quot; SECURITYMODE=SQL SAPWD=&quot;azerty&quot;
+</code></pre></div>
+<ul>
+  <li>INSTANCENAME=&quot;MSDE140405&quot; — це буде ім’я нашого екземпляра MSDE. Можна встановити кілька таких екземплярів.
+  </li>
+  <li>SECURITYMODE=SQL — СДБ працюватиме в режимі змішаної автентифікації. Таким чином, підключитися до MSDE можна буде двома способами:
+    <ul>
+      <li>за допомогою облікового запису адміністратора Windows
+      </li>
+      <li>за допомогою облікового запису MSDE — у цьому випадку буде потрібно ввести логін та пароль. Саме цей режим слід використовувати в програмі, яка підключається до бази даних SGBD.
+      </li>
+    </ul>
+  </li>
+  <li>SAPWD=&quot;azerty&quot; — це буде пароль користувача <b>sa</b> з SGBD. Користувач [sa] має адміністративні права на SGBD.
+  </li>
+</ul>
+
+<p>Для використання SGBD у мережі слід виконати таку команду:</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-47-1" name="__codelineno-47-1" href="#__codelineno-47-1"></a>dos&gt;setup INSTANCENAME=&quot;MSDE140405&quot; SECURITYMODE=SQL SAPWD=&quot;azerty&quot; DISABLENETWORKPROTOCOLS=0
+</code></pre></div>
+<p>Програма встановлення є мінімалістичною і завершується без будь-яких повідомлень... Проте можна побачити, що SGBD було встановлено за допомогою опції [Menu Démarrer -&gt; Panneau de configuration -&gt; Ajouter et supprimer des programmes]:</p>
+<p><img src="images/100000000000023800000020FB0EA27F.png" width="568" height="32" style="width:15.027cm;height:0.847cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000023800000020FB0EA27F.png" /></p>
+<p>Встановлення зазвичай відбувається в папці C:\Program Files\Microsoft SQL Server\MSSQL$nomInstance:</p>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/100000000000014100000089A7D7107E.png" width="257" height="110" style="display:inline-block; margin:4px;width:6.787cm;height:2.9cm;" class="odt-zoomable" data-zoom-src="images/100000000000014100000089A7D7107E.png" /></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/1000000000000155000000689A515F2E.png" width="273" height="83" style="display:inline-block; margin:4px;width:7.22cm;height:2.2cm;" class="odt-zoomable" data-zoom-src="images/1000000000000155000000689A515F2E.png" /></td></tr></table>
+
+<p>У папці [LOG] інсталяційного каталогу знаходиться файл журналу етапу інсталяції SGBD. У ньому міститься важлива інформація: ім’я екземпляра MSDE:</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-48-1" name="__codelineno-48-1" href="#__codelineno-48-1"></a>2005-04-14 08:14:29.37 spid4     Le nom du serveur est «PORTABLE1_TAHE\MSDE140405».
+</code></pre></div>
+<p>Важливо знати це ім’я, оскільки воно знадобиться всім клієнтам SGBD. За відсутності цих журналів можна дізнатися ім’я сервера MSDE, яке становить [machine_windows\nom_instance_MSDE]. Ім’я комп’ютера можна знайти в кількох місцях. Наприклад:</p>
+<ul>
+  <li>клацніть правою кнопкою миші на [poste de travail] на робочому столі, виберіть опцію [propriétés], а потім панель [Nom de l&#x27;ordinateur]:
+  </li>
+</ul>
+
+<p><img src="images/1000000000000100000000EC8C3671B7.png" width="179" height="165" style="width:4.74cm;height:4.367cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/1000000000000100000000EC8C3671B7.png" /></p>
+<p>Досі невідомо, як запустити сервер MSDE. Зазвичай ярлик розміщується в папці [Démarrer/Démarrage]. </p>
+<p><img src="images/10000000000002270000005DD3B3041E.png" width="386" height="65" style="width:10.201cm;height:1.72cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000002270000005DD3B3041E.png" /></p>
+<p>Якщо переглянути властивості цього ярлика, можна побачити, що його ціль така:</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-49-1" name="__codelineno-49-1" href="#__codelineno-49-1"></a>&quot;C:\Program Files\Microsoft SQL Server\80\Tools\Binn\sqlmangr.exe&quot; /n
+</code></pre></div>
+<p>У папці [ C:\Program Files\Microsoft SQL Server] є такі підпапки:</p>
+<p><img src="images/10000000000000950000004F159055FB.png" width="149" height="79" style="width:3.941cm;height:2.088cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000000950000004F159055FB.png" /></p>
+<ul>
+  <li>MSSQL$MSDE140405 — це папка екземпляра MSDE, який ми щойно встановили.
+  </li>
+  <li>MSSQL — це папка попереднього екземпляра MSDE. Оскільки вона не має назви, її називають екземпляром за замовчуванням.
+  </li>
+  <li>Папка [80] є спільною для різних встановлених екземплярів MSDE. Ціль [sqlmangr.exe] ярлика, що запускає екземпляр MSDE, знаходиться в папці [ 80\Tools\Binn].
+  </li>
+</ul>
+
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">Запустимо MSDE за допомогою ярлика [Démarrer -&gt; Programmes -&gt; Démarrage]. Практично нічого не відбувається, окрім того, що у статусному рядку з’явилася іконка:</div><img src="images/10000000000000630000002677E94433.png" width="99" height="38" style="display:inline-block; margin:4px;width:2.618cm;height:1.004cm;" class="odt-zoomable" data-zoom-src="images/10000000000000630000002677E94433.png" /></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">Двічі клацнімо на цій іконці:</div><img src="images/100000000000011E000001036BBBC883.png" width="200" height="155" style="display:inline-block; margin:4px;width:5.299cm;height:4.11cm;" class="odt-zoomable" data-zoom-src="images/100000000000011E000001036BBBC883.png" /></td></tr></table>
+
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">Сервер MSDE, запропонований тут, є сервером за замовчуванням</div><div style="margin:0 0 0.5em 0">[PORTABLE1_TAHE], який вже встановлений на комп’ютері. Нагадаємо, що</div><div style="margin:0 0 0.5em 0"> сервер MSDE, який ми встановили, називається</div><div style="margin:0 0 0.5em 0"> [PORTABLE1_TAHE\MSDE140405]. Змінюємо</div><div style="margin:0 0 0.5em 0"> ім’я сервера у відповідному полі:</div><img src="images/100000000000011C0000010057486782.png" width="199" height="179" style="display:inline-block; margin:4px;width:5.258cm;height:4.74cm;" class="odt-zoomable" data-zoom-src="images/100000000000011C0000010057486782.png" /></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">Якщо все пройде успішно, екземпляр [MSDE140405] має запуститися:</div><img src="images/10000000000001210000010268205001.png" width="202" height="181" style="display:inline-block; margin:4px;width:5.35cm;height:4.778cm;" class="odt-zoomable" data-zoom-src="images/10000000000001210000010268205001.png" /></td></tr></table>
+
+<p>Можна провести першу перевірку. У тій самій папці, де знаходиться [sqlmangr.exe], є консольний клієнт [osql.exe], який дозволяє підключитися до сервера MSDE та надсилати команди SQL. Під час інсталяції ми призначили пароль [azerty] адміністратору [sa] нашого сервера MSDE. За допомогою консольного клієнта ми підключимося до щойно встановленого сервера. Якщо виконати команду [osql -?], відобразиться список можливих параметрів:</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-50-1" name="__codelineno-50-1" href="#__codelineno-50-1"></a>C:\Program Files\Microsoft SQL Server\80\Tools\Binn&gt;osql -?
+<a id="__codelineno-50-2" name="__codelineno-50-2" href="#__codelineno-50-2"></a>utilisation : osql
+<a id="__codelineno-50-3" name="__codelineno-50-3" href="#__codelineno-50-3"></a>  [-U ID de connexion]
+<a id="__codelineno-50-4" name="__codelineno-50-4" href="#__codelineno-50-4"></a>  [-P mot de passe]
+<a id="__codelineno-50-5" name="__codelineno-50-5" href="#__codelineno-50-5"></a>  [-S serveur]
+<a id="__codelineno-50-6" name="__codelineno-50-6" href="#__codelineno-50-6"></a>  [-H nom de l&#39;hôte]
+<a id="__codelineno-50-7" name="__codelineno-50-7" href="#__codelineno-50-7"></a>  [-E connexion approuvée]
+<a id="__codelineno-50-8" name="__codelineno-50-8" href="#__codelineno-50-8"></a>  [-d utiliser le nom de la base de données]
+<a id="__codelineno-50-9" name="__codelineno-50-9" href="#__codelineno-50-9"></a>  [-l limite du temps de connexion]
+<a id="__codelineno-50-10" name="__codelineno-50-10" href="#__codelineno-50-10"></a>  [-t limite du temps de requête]
+<a id="__codelineno-50-11" name="__codelineno-50-11" href="#__codelineno-50-11"></a>  [-h en-têtes]
+<a id="__codelineno-50-12" name="__codelineno-50-12" href="#__codelineno-50-12"></a>  [-s séparateur de colonnes]
+<a id="__codelineno-50-13" name="__codelineno-50-13" href="#__codelineno-50-13"></a>  [-w largeur de colonne]
+<a id="__codelineno-50-14" name="__codelineno-50-14" href="#__codelineno-50-14"></a>  [-a taille du paquet]
+<a id="__codelineno-50-15" name="__codelineno-50-15" href="#__codelineno-50-15"></a>  [-e entrée d&#39;écho]
+<a id="__codelineno-50-16" name="__codelineno-50-16" href="#__codelineno-50-16"></a>  [-I Activer les identificateurs marqués]
+<a id="__codelineno-50-17" name="__codelineno-50-17" href="#__codelineno-50-17"></a>  [-L liste des serveurs]
+<a id="__codelineno-50-18" name="__codelineno-50-18" href="#__codelineno-50-18"></a>  [-c fin de cmd]           [-D nom ODBC DSN]
+<a id="__codelineno-50-19" name="__codelineno-50-19" href="#__codelineno-50-19"></a>  [-q &quot;requête cmdline&quot;]
+<a id="__codelineno-50-20" name="__codelineno-50-20" href="#__codelineno-50-20"></a>  [-Q &quot;requête cmdline&quot; et quitter]
+<a id="__codelineno-50-21" name="__codelineno-50-21" href="#__codelineno-50-21"></a>  [-n supprimer la numérotation]
+<a id="__codelineno-50-22" name="__codelineno-50-22" href="#__codelineno-50-22"></a>  [-m niveau d&#39;erreur]
+<a id="__codelineno-50-23" name="__codelineno-50-23" href="#__codelineno-50-23"></a>  [-r msgs vers stderr]
+<a id="__codelineno-50-24" name="__codelineno-50-24" href="#__codelineno-50-24"></a>  [-V severitylevel]
+<a id="__codelineno-50-25" name="__codelineno-50-25" href="#__codelineno-50-25"></a>  [-i fichier d&#39;entrée]
+<a id="__codelineno-50-26" name="__codelineno-50-26" href="#__codelineno-50-26"></a>  [-o fichier de sortie]
+<a id="__codelineno-50-27" name="__codelineno-50-27" href="#__codelineno-50-27"></a>  [-p imprimer les statistiques]  [-b abandon du lot d&#39;instruction après erreur]
+<a id="__codelineno-50-28" name="__codelineno-50-28" href="#__codelineno-50-28"></a>
+<a id="__codelineno-50-29" name="__codelineno-50-29" href="#__codelineno-50-29"></a>  [-X[1] désactive les commandes [et quitte avec un avertissement]]
+<a id="__codelineno-50-30" name="__codelineno-50-30" href="#__codelineno-50-30"></a>  [-O utiliser le comportement Old ISQL désactive les éléments suivants]
+<a id="__codelineno-50-31" name="__codelineno-50-31" href="#__codelineno-50-31"></a>      &lt;EOF&gt; traitement par lot d&#39;instructions
+<a id="__codelineno-50-32" name="__codelineno-50-32" href="#__codelineno-50-32"></a>      Mise à l&#39;échelle automatique de la largeur de la console
+<a id="__codelineno-50-33" name="__codelineno-50-33" href="#__codelineno-50-33"></a>      Messages larges
+<a id="__codelineno-50-34" name="__codelineno-50-34" href="#__codelineno-50-34"></a>      niveau d&#39;erreur par défaut de  -1 au lieu de 1
+<a id="__codelineno-50-35" name="__codelineno-50-35" href="#__codelineno-50-35"></a>  [-? description de la syntaxe]
+</code></pre></div>
+<p>Запустимо сервер [MSDE140405], як зазначено вище, а потім у вікні командного рядка скористаємося командою [osql], щоб підключитися до сервера [portable1_tahe\msde140405] під ім’ям [sa, azerty]:</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-51-1" name="__codelineno-51-1" href="#__codelineno-51-1"></a>C:\Program Files\Microsoft SQL Server\80\Tools\Binn&gt;OSQL.EXE -U sa -S portable1_tahe\msde140405 -P azerty
+<a id="__codelineno-51-2" name="__codelineno-51-2" href="#__codelineno-51-2"></a>1&gt;
+</code></pre></div>
+<p>Запрошення [1&gt;] вказує, що [osql] очікує на команду. Ми успішно підключилися. Щоб правильно користуватися [osql], слід ознайомитися з документацією до MSDE. Вона доступна у різних форматах (pdf, htmlhelp тощо). Ця документація є дуже об’ємною. Зазвичай для роботи з базою даних MSDE краще використовувати графічний клієнт. Саме це пропонується трохи далі. Щоб вийти з [osql], використовується команда [exit]:</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-52-1" name="__codelineno-52-1" href="#__codelineno-52-1"></a>1&gt; exit
+</code></pre></div>
+<p>Тепер ми розглянемо, як створювати бази даних на щойно встановленому сервері MSDE. Перед цим ми коротко ознайомимося з інструментом [MSDE Manager], що дозволяє змінити режим автентифікації сервера MSDE. Дійсно, якщо встановити такий сервер із використанням стандартних параметрів інсталяції, режим автентифікації сервера буде типу [authentification windows]. Цей тип автентифікації дозволяє доступ лише користувачам, ідентифікованим на комп’ютері з ОС Windows (можливо, через домен). Для програми VB.NET, яка хоче підключитися до бази даних для використання її вмісту, цей режим виявляється малопрактичним. Ще гірше ситуація для Java-додатків, які отримують доступ до SGBD через драйвер JDBC. У такому разі краще використовувати змішану автентифікацію, яка, на додаток до попередньої автентифікації, приймає комбінації (логін, пароль), задекларовані в SGBD.  Цю операцію можна виконати за допомогою інструменту [MSDE Manager].</p>
+<h2 id="313-msde-manager">3.13. <span style="color: #4f81bd">Де знайти MSDE Manager?</span></h2>
+<p>[MSDE Manager] — це інструмент адміністрування SGBD та MSDE. Його можна знайти за посиланням URL та [http://www.valesoftware.com/].</p>
+<p>Завантажити безкоштовну версію можна за посиланням вище:</p>
+<p><img src="images/10000000000001DF000000A58DD9EB0F.png" width="335" height="116" style="width:8.871cm;height:3.057cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000001DF000000A58DD9EB0F.png" /></p>
+<p><img src="images/10000000000002830000006F9DD0057E.png" width="452" height="79" style="width:11.957cm;height:2.088cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000002830000006F9DD0057E.png" /></p>
+<p>Пробна версія діє протягом короткого часу. Це підходить, оскільки ми будемо використовувати її лише для однієї конкретної дії. Завантажуємо та встановлюємо програму. На робочому столі з’являється ярлик. Використовуємо його для запуску MSDE Manager. Пройшовши перші вікна, ми потрапляємо до такого:</p>
+<p><img src="images/10000000000000CC000000734605C99E.png" width="163" height="92" style="width:4.32cm;height:2.431cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000000CC000000734605C99E.png" /></p>
+<ul>
+  <li>запустіть сервер MSDE140405
+  </li>
+  <li>ви повинні увійти на комп’ютер з Windows як адміністратор
+  </li>
+  <li>клацніть правою кнопкою миші на посилання [SQL Server Group] і виберіть опцію [New SQL Server Registration]:
+  </li>
+</ul>
+
+<p><img src="images/10000000000000BA000001289A7A947B.png" width="130" height="207" style="width:3.44cm;height:5.479cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000000BA000001289A7A947B.png" /></p>
+<p><img src="images/1000000000000118000000659AB4849C.png" width="196" height="71" style="width:5.181cm;height:1.87cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/1000000000000118000000659AB4849C.png" /></p>
+<p>З’явиться така сторінка властивостей:</p>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/1000000000000179000001C23D304EEB.png" width="264" height="315" style="display:inline-block; margin:4px;width:6.98cm;height:8.331cm;" class="odt-zoomable" data-zoom-src="images/1000000000000179000001C23D304EEB.png" /></td></tr></table>
+
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div markdown="block">
+<div class="highlight"><pre><span></span><code><a id="__codelineno-53-1" name="__codelineno-53-1" href="#__codelineno-53-1"></a>Server Name 
+</code></pre></div>
+</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0"> <b>portable1_tahe\msde140405 </b>— ім’я екземпляра MSDE, до якого ви хочете підключитися</div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div markdown="block">
+<div class="highlight"><pre><span></span><code><a id="__codelineno-54-1" name="__codelineno-54-1" href="#__codelineno-54-1"></a>Connection 
+</code></pre></div>
+</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0"><b>Аутентифікація Windows </b>— цей режим завжди доступний і дозволяє адміністратору комп’ютера з ОС Windows підключитися до сервера MSDE</div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div markdown="block">
+<div class="highlight"><pre><span></span><code><a id="__codelineno-55-1" name="__codelineno-55-1" href="#__codelineno-55-1"></a>Server Group 
+</code></pre></div>
+</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0"> Виберіть єдину групу серверів, що відображається: [SQL Server Group]</div></td></tr></table>
+
+<p>Після натискання [OK] відображається дерево властивостей сервера MSDE140405:</p>
+<p><img src="images/10000000000001170000008AA5D14AF0.png" width="195" height="97" style="width:5.158cm;height:2.558cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000001170000008AA5D14AF0.png" /></p>
+<p>Ми могли б почати створювати бази даних. Але ми цього не робитимемо, оскільки будемо використовувати інший продукт — клон продукту IBExpert, який ми вже розглядали. Ми просто змінимо режим автентифікації для MSDE. Клацнімо правою кнопкою миші на сервері MSDE140405, показаному вище, і виберемо опцію [Design]:</p>
+<p><img src="images/1000000000000124000000CDEAD66674.png" width="204" height="144" style="width:5.41cm;height:3.798cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/1000000000000124000000CDEAD66674.png" /></p>
+<p>З’явиться таке інформаційне вікно:</p>
+<p><img src="images/100000000000019900000177994A8959.png" width="286" height="262" style="width:7.571cm;height:6.937cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000019900000177994A8959.png" /></p>
+<p>Панель [General] містить інформацію про сервер MSDE, до якого ми підключені. Нас цікавить саме сторінка [Security]:</p>
+<p><img src="images/100000000000011F000000B4FC932507.png" width="201" height="126" style="width:5.308cm;height:3.328cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000011F000000B4FC932507.png" /></p>
+<p>Тут потрібно переконатися, що режим автентифікації MSDE дійсно відповідає [SQL Server and Windows]. Таким чином, підключитися до MSDE можна двома способами:</p>
+<ul>
+  <li>за допомогою облікового запису адміністратора Windows — саме так було зроблено в цьому випадку
+  </li>
+  <li>за допомогою облікового запису MSDE — у цьому випадку буде потрібно ввести логін та пароль. Саме цей режим слід використовувати в програмі, яка підключається до бази даних SGBD.
+  </li>
+</ul>
+
+<p>Підтверджуємо цей вибір і закриваємо MSDE Manager. Він нам більше не знадобиться. Для створення баз даних MSDE ми будемо використовувати інший інструмент: EMS MS SQL Manager.</p>
+<p><span id="mssqlmanager" name="mssqlmanager" class="odt-bookmark-anchor"></span></p>
+<h2 id="314-ems-ms-sql-manager">3.14. <span style="color: #4f81bd"><strong>Де знайти EMS</strong> <strong>, MS та SQL Manager?</strong></span></h2>
+<p>EMS, MS, SQL Manager — це графічний інструмент для роботи з SGBD Microsoft SQL Server і, відповідно, MSDE. Він дуже схожий на описаний раніше інструмент IB-Expert. Він доступний у версії URL [http://sqlmanager.net/] (квітень 2005 року):</p>
+<p><img src="images/1000000000000243000001C00FDC0A0E.png" width="405" height="314" style="width:10.717cm;height:8.301cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/1000000000000243000001C00FDC0A0E.png" /></p>
+<p>На сайті доступні адміністративні панелі для багатьох SGBD. Перейдіть за посиланням [MS SQL Manager]:</p>
+<p><img src="images/100000000000024A00000109AFBE30FE.png" width="410" height="186" style="width:10.85cm;height:4.911cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000024A00000109AFBE30FE.png" /></p>
+<p>Вище ми обираємо полегшену версію продукту. Завантажте та встановіть її. У вас з’явиться папка, схожа на таку:</p>
+<p><img src="images/1000000000000099000000A360E69812.png" width="107" height="114" style="width:2.828cm;height:3.02cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/1000000000000099000000A360E69812.png" /></p>
+<p>Виконуваний файл — [MsManager.exe]. Зазвичай у меню доступний ярлик [Démarrer]:</p>
+<p><img src="images/10000000000000C70000004DAB473BF3.png" width="199" height="77" style="width:5.263cm;height:2.036cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000000C70000004DAB473BF3.png" /></p>
+<p>Після запуску MS SQL Manager відображає таке вікно:</p>
+<p><img src="images/10000000000001B200000093E7F28B18.png" width="304" height="103" style="width:8.04cm;height:2.718cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000001B200000093E7F28B18.png" /></p>
+<p>Почнемо з реєстрації сервера MSDE, з яким ми хочемо працювати, за допомогою опції [Database/Register Host]:</p>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/1000000000000613000001EAAFA0E555.png" width="680" height="214" style="display:inline-block; margin:4px;width:17.997cm;height:5.669cm;" class="odt-zoomable" data-zoom-src="images/1000000000000613000001EAAFA0E555.png" /></td></tr></table>
+
+<p><strong>Коментарі</strong>:</p>
+<ul>
+  <li>к<b>рок 1 </b>— як уже зазначалося, MSDE підтримує два режими автентифікації: Windows та SQL Server. У режимі [windows] використовуються облікові записи комп’ютера під управлінням Windows. У режимі [SQL Server] використовуються облікові записи сервера SGBD. [SQL Server] може працювати в режимі [Windows] або в змішаному режимі [Windows, SQL Server]. Режим автентифікації [Windows] завжди доступний. Натомість змішаний режим автентифікації не завжди активний. Ми вже розглядали, як його активувати за допомогою MSDE Manager. У наведеному вище прикладі вхід відбувся за допомогою облікового запису адміністратора.
+  </li>
+  <li><b>Крок 2 </b>— після успішної автентифікації пропонуються бази даних MSDE за замовчуванням. Вище були вибрані всі з них.
+  </li>
+</ul>
+
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/10000000000004CF000002EE7F83EA87.png" width="616" height="375" style="display:inline-block; margin:4px;width:16.286cm;height:9.922cm;" class="odt-zoomable" data-zoom-src="images/10000000000004CF000002EE7F83EA87.png" /></td></tr></table>
+
+<p><strong>Коментарі</strong>:</p>
+<ul>
+  <li><b>крок 3</b>: можна вибрати параметри адміністрування обраних баз даних. Тут збережено параметри, запропоновані за замовчуванням.
+  </li>
+  <li><b>Крок 4</b>: ми реєструємо сервер MSDE за допомогою кнопки [Register]
+  </li>
+</ul>
+
+<p>Після цього сервер MSDE з’являється в оглядачі баз даних:</p>
+<p><img src="images/10000000000000F80000006E05D35EDC.png" width="198" height="88" style="width:5.248cm;height:2.328cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000000F80000006E05D35EDC.png" /></p>
+<p>Скористаємося опцією [Database/Create Database] для створення бази даних:</p>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/100000000000065E00000318EE5E28A4.png" width="680" height="330" style="display:inline-block; margin:4px;width:17.997cm;height:8.744cm;" class="odt-zoomable" data-zoom-src="images/100000000000065E00000318EE5E28A4.png" /></td></tr></table>
+
+<p><strong>Крок 2:</strong></p>
+<p>Коли з’являється ця інформаційна сторінка, це означає, що база даних [dbarticles] створена. Перевірити це можна за допомогою кнопки [Test Connect]. У полі [Database alias] можна ввести будь-що. Тут ми вказали:</p>
+<ul>
+  <li>назву бази даних
+  </li>
+  <li>назву сервера MSDE, на якому вона розміщена
+  </li>
+  <li>ім&#x27;я користувача [admarticles], який буде власником цієї бази, та його пароль [mdparticles]. Цей користувач ще не створений, але буде створений найближчим часом.
+  </li>
+</ul>
+
+<p><strong>Крок 3:</strong></p>
+<ul>
+  <li>за допомогою кнопки [Register] ми реєструємо нову базу даних у [MS SQL Server ]. Після реєстрації база даних [admarticles] з’являється у списку баз даних. Подвійне клацання по ній відкриває дерево її властивостей.
+  </li>
+</ul>
+
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/10000000000001340000007FFDA0B774.png" width="246" height="102" style="display:inline-block; margin:4px;width:6.518cm;height:2.688cm;" class="odt-zoomable" data-zoom-src="images/10000000000001340000007FFDA0B774.png" /></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/100000000000012A0000012E1B525A1E.png" width="238" height="242" style="display:inline-block; margin:4px;width:6.308cm;height:6.391cm;" class="odt-zoomable" data-zoom-src="images/100000000000012A0000012E1B525A1E.png" /></td></tr></table>
+
+<p>Створимо новий логін для входу, який буде адміністратором бази даних [admarticles].</p>
+<ul>
+  <li>Виберіть опцію [Tools/Login manager]:
+  </li>
+</ul>
+
+<p><img src="images/100000000000010D00000056DBE8E5DB.png" width="215" height="69" style="width:5.689cm;height:1.819cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000010D00000056DBE8E5DB.png" /></p>
+<ul>
+  <li>Бачимо, що вже визначено два логіни:
+    <ul>
+      <li>[BUILTIN\Administrateurs]: цей обліковий запис використовує аутентифікацію Windows. Він представляє адміністраторів комп’ютера з ОС Windows, на якому розташований сервер MSDE
+      </li>
+      <li><b>sa</b>: цей логін використовує аутентифікацію SQL. За замовчуванням це адміністратор сервера MSDE. Нагадаємо, що тут, згідно з налаштуваннями під час встановлення SGBD MSDE, його пароль — [azerty].
+      </li>
+    </ul>
+  </li>
+</ul>
+
+<ul>
+  <li>Клацнімо правою кнопкою миші на області логінів і додамо новий логін:
+  </li>
+</ul>
+
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/1000000000000081000000659013FEBF.png" width="103" height="81" style="display:inline-block; margin:4px;width:2.731cm;height:2.14cm;" class="odt-zoomable" data-zoom-src="images/1000000000000081000000659013FEBF.png" /></td></tr></table>
+
+<ul>
+  <li>З’явиться вікно, у якому ми визначаємо параметри нового логіна:
+  </li>
+</ul>
+
+<p><img src="images/100000000000015A000000E2BC1C789F.png" width="277" height="181" style="width:7.318cm;height:4.778cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000015A000000E2BC1C789F.png" /></p>
+<ul>
+  <li><b>Ім’я логіна</b>: admarticles
+  </li>
+  <li><b>Пароль</b>: mdparticles
+  </li>
+</ul>
+
+<ul>
+  <li>Після натискання кнопки [OK] менеджер MS показує нам запити SQL, які він буде виконувати:
+  </li>
+</ul>
+
+<p><img src="images/10000000000001E40000003EE2415138.png" width="387" height="50" style="width:10.238cm;height:1.311cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000001E40000003EE2415138.png" /></p>
+<p>Мова SQL, представлена вище, — це Transact-SQL, мова SQL з MSDE. Ми запитуємо виконання цього коду за допомогою [OK]</p>
+<ul>
+  <li>новий логін додається до списку логінів:
+  </li>
+</ul>
+
+<p><img src="images/100000000000011E0000006724CBEBE0.png" width="229" height="82" style="width:6.048cm;height:2.178cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000011E0000006724CBEBE0.png" /></p>
+<ul>
+  <li>у вікні властивостей бази даних [dbarticles] клацніть правою кнопкою миші на [users], щоб створити користувача з правами доступу до бази даних [dbarticles]:
+  </li>
+</ul>
+
+<p><img src="images/10000000000001560000009F1C867502.png" width="274" height="127" style="width:7.241cm;height:3.371cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000001560000009F1C867502.png" /></p>
+<ul>
+  <li>після чого з’явиться таке вікно:
+  </li>
+</ul>
+
+<p><img src="images/10000000000001650000005AFC39A022.png" width="285" height="72" style="width:7.548cm;height:1.909cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000001650000005AFC39A022.png" /></p>
+<ul>
+  <li>у списку [Login] міститься перелік існуючих логінів. Вибираємо логін [admarticles].
+  </li>
+  <li>У полі [Name] вказуємо ім’я користувача. До одного логіна може бути прив’язано декількох користувачів. Тому в MSDE для створення користувача спочатку потрібно створити логін. Панель [User] виглядає наступним чином:
+  </li>
+</ul>
+
+<p><img src="images/100000000000015A00000059F980FD15.png" width="277" height="71" style="width:7.318cm;height:1.879cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000015A00000059F980FD15.png" /></p>
+<ul>
+  <li>тепер перейдемо до панелі [Member Of], яка дозволить нам визначити права нашого користувача:
+  </li>
+</ul>
+
+<p><img src="images/100000000000016F000000C50A71CFA3.png" width="302" height="159" style="width:7.98cm;height:4.209cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000016F000000C50A71CFA3.png" /></p>
+<ul>
+  <li>Я не є постійним користувачем MSDE і не знаю точного значення кожної з ролей, запропонованих у лівому вікні. Роль [db_owner] виглядає привабливо (owner = власник). Тому ми обираємо її для нашого користувача [admarticles]:
+  </li>
+</ul>
+
+<p><img src="images/1000000000000243000000CF78626571.png" width="463" height="166" style="width:12.248cm;height:4.38cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/1000000000000243000000CF78626571.png" /></p>
+<ul>
+  <li> підтверджуємо наш вибір за допомогою кнопки [Compile], розташованої вище. Запити SQL, що подаються на виконання, є такими:
+  </li>
+</ul>
+
+<p><img src="images/10000000000001BB00000071DAF2A914.png" width="354" height="90" style="width:9.379cm;height:2.388cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000001BB00000071DAF2A914.png" /></p>
+<ul>
+  <li>ми компілюємо їх за допомогою [OK]. Тепер у нас є користувач бази даних [dbarticles]:
+  </li>
+</ul>
+
+<p><img src="images/10000000000000B2000000D4C3B0CA8C.png" width="142" height="170" style="width:3.768cm;height:4.491cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000000B2000000D4C3B0CA8C.png" /></p>
+<ul>
+  <li>Тепер створимо таблицю. Клацніть правою кнопкою миші на [Tables] і виберіть опцію [New Table]. З’явиться вікно налаштування властивостей таблиці:
+  </li>
+</ul>
+
+<p><img src="images/10000000000000FB000000B35FEECC85.png" width="201" height="143" style="width:5.308cm;height:3.791cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000000FB000000B35FEECC85.png" /></p>
+<ul>
+  <li>Спочатку дамо таблиці ім’я [ARTICLES], скориставшись полем введення [Table Name]. Далі перейдемо до панелі [Fields]:
+  </li>
+</ul>
+
+<p><img src="images/10000000000002800000005D43DEA536.png" width="512" height="74" style="width:13.54cm;height:1.969cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000002800000005D43DEA536.png" /></p>
+<ul>
+  <li>визначимо такі поля:
+  </li>
+</ul>
+
+<p><img src="images/10000000000001D6000000C8B0EB8B41.png" width="376" height="160" style="width:9.948cm;height:4.23cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000001D6000000C8B0EB8B41.png" /></p>
+<p>Доки ми не «скомпілювали» наше визначення, таблиця не створюється. Скористаємося кнопкою [Compile] вище, щоб завершити визначення таблиці. [MS SQL Manager] готує запити SQL для створення таблиці та запитує підтвердження:</p>
+<p><img src="images/100000000000011B000000B473BBB9C3.png" width="226" height="144" style="width:5.988cm;height:3.808cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000011B000000B473BBB9C3.png" /></p>
+<p>Цікаво, що [MS SQL Manager] відображає запити SQL, які він виконав. Це дозволяє одночасно вивчати мову Transact-SQL. Кнопка [Commit] дозволяє підтвердити поточну транзакцію, а [Rollback] — скасувати її. Тут ми підтверджуємо її за допомогою [Commit]. Після цього [MS SQL Manager] додає створену таблицю до дерева нашої бази даних:</p>
+<p><img src="images/10000000000000F000000051617DF85F.png" width="192" height="65" style="width:5.078cm;height:1.707cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000000F000000051617DF85F.png" /></p>
+<p>Двічі клацнувши на таблиці, ми отримуємо доступ до її властивостей:</p>
+<p><img src="images/10000000000001E100000072F8761D66.png" width="385" height="91" style="width:10.178cm;height:2.408cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000001E100000072F8761D66.png" /></p>
+<p>Панель [Checks] дозволяє додати до таблиці нові обмеження цілісності. Для таблиці [ARTICLES] ми створимо такі обмеження:</p>
+<ul>
+  <li>поля [ID, PRIX, STOCKACTUEL, STOKMINIMUM] повинні бути &gt;=0
+  </li>
+  <li>поле [NOM] має бути не порожнім
+  </li>
+</ul>
+
+<p>У панелі [Checks] клацнімо правою кнопкою миші на порожній області, щоб додати нове обмеження [New check]:</p>
+<p><img src="images/100000000000010C000000A03751D327.png" width="214" height="128" style="width:5.667cm;height:3.388cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000010C000000A03751D327.png" /></p>
+<ul>
+  <li>Вікно редагування обмежень виглядає наступним чином:
+  </li>
+</ul>
+
+<p><img src="images/10000000000001EF0000009FF56A75B9.png" width="396" height="127" style="width:10.478cm;height:3.371cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000001EF0000009FF56A75B9.png" /></p>
+<p><strong>Name</strong>: назва обмеження</p>
+<p><strong>Таблиця</strong>: таблиця, на яку діє обмеження</p>
+<p><strong>Визначення</strong>: вираз обмеження</p>
+<p>Обмеження компілюється за допомогою кнопки [Compile], розташованої вище.</p>
+<ul>
+  <li>Знову [MS SQL Manager] показує виконані команди SQL:
+  </li>
+</ul>
+
+<p><img src="images/100000000000018B00000054AA47A42C.png" width="316" height="67" style="width:8.361cm;height:1.78cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000018B00000054AA47A42C.png" /></p>
+<ul>
+  <li>їх підтверджують за допомогою кнопки [Commit] (не показано). Якщо повернутися до панелі [Checks] таблиці [ARTICLES], з’являється нове обмеження:
+  </li>
+</ul>
+
+<p><img src="images/10000000000000E40000006238B5E10A.png" width="183" height="78" style="width:4.83cm;height:2.071cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000000E40000006238B5E10A.png" /></p>
+<ul>
+  <li>таким самим чином ми визначаємо інші обмеження, щоб у підсумку отримати такий список:
+  </li>
+</ul>
+
+<p><img src="images/1000000000000132000000A96EA53B96.png" width="214" height="118" style="width:5.667cm;height:3.127cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/1000000000000132000000A96EA53B96.png" /></p>
+<p>Зробивши це, відкриємо панель [DDL] таблиці [ARTICLES]: </p>
+<p><img src="images/100000000000020D0000006A366B0E67.png" width="420" height="85" style="width:11.111cm;height:2.238cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000020D0000006A366B0E67.png" /></p>
+<p>Вона містить код Transact-SQL для створення таблиці з усіма її обмеженнями. Цей код можна зберегти у вигляді скрипта, щоб згодом його виконати:</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-56-1" name="__codelineno-56-1" href="#__codelineno-56-1"></a><span class="k">CREATE</span><span class="w"> </span><span class="k">TABLE</span><span class="w"> </span><span class="p">[</span><span class="n">ARTICLES</span><span class="p">]</span><span class="w"> </span><span class="p">(</span>
+<a id="__codelineno-56-2" name="__codelineno-56-2" href="#__codelineno-56-2"></a><span class="w">  </span><span class="p">[</span><span class="n">id</span><span class="p">]</span><span class="w"> </span><span class="nb">int</span><span class="w"> </span><span class="k">NOT</span><span class="w"> </span><span class="k">NULL</span><span class="p">,</span>
+<a id="__codelineno-56-3" name="__codelineno-56-3" href="#__codelineno-56-3"></a><span class="w">  </span><span class="p">[</span><span class="n">nom</span><span class="p">]</span><span class="w"> </span><span class="nb">varchar</span><span class="p">(</span><span class="mi">20</span><span class="p">)</span><span class="w"> </span><span class="k">COLLATE</span><span class="w"> </span><span class="n">French_CI_AS</span><span class="w"> </span><span class="k">NOT</span><span class="w"> </span><span class="k">NULL</span><span class="p">,</span>
+<a id="__codelineno-56-4" name="__codelineno-56-4" href="#__codelineno-56-4"></a><span class="w">  </span><span class="p">[</span><span class="n">prix</span><span class="p">]</span><span class="w"> </span><span class="nb">float</span><span class="p">(</span><span class="mi">53</span><span class="p">)</span><span class="w"> </span><span class="k">NOT</span><span class="w"> </span><span class="k">NULL</span><span class="p">,</span>
+<a id="__codelineno-56-5" name="__codelineno-56-5" href="#__codelineno-56-5"></a><span class="w">  </span><span class="p">[</span><span class="n">stockactuel</span><span class="p">]</span><span class="w"> </span><span class="nb">int</span><span class="w"> </span><span class="k">NOT</span><span class="w"> </span><span class="k">NULL</span><span class="p">,</span>
+<a id="__codelineno-56-6" name="__codelineno-56-6" href="#__codelineno-56-6"></a><span class="w">  </span><span class="p">[</span><span class="n">stockminimum</span><span class="p">]</span><span class="w"> </span><span class="nb">int</span><span class="w"> </span><span class="k">NOT</span><span class="w"> </span><span class="k">NULL</span><span class="p">,</span>
+<a id="__codelineno-56-7" name="__codelineno-56-7" href="#__codelineno-56-7"></a><span class="w">  </span><span class="k">CONSTRAINT</span><span class="w"> </span><span class="p">[</span><span class="n">ARTICLES_uq</span><span class="p">]</span><span class="w"> </span><span class="k">UNIQUE</span><span class="w"> </span><span class="p">([</span><span class="n">nom</span><span class="p">]),</span>
+<a id="__codelineno-56-8" name="__codelineno-56-8" href="#__codelineno-56-8"></a><span class="w">  </span><span class="k">PRIMARY</span><span class="w"> </span><span class="k">KEY</span><span class="w"> </span><span class="p">([</span><span class="n">id</span><span class="p">]),</span>
+<a id="__codelineno-56-9" name="__codelineno-56-9" href="#__codelineno-56-9"></a><span class="w">  </span><span class="k">CONSTRAINT</span><span class="w"> </span><span class="p">[</span><span class="n">ARTICLES_ck_id</span><span class="p">]</span><span class="w"> </span><span class="k">CHECK</span><span class="w"> </span><span class="p">([</span><span class="n">id</span><span class="p">]</span><span class="w"> </span><span class="o">&gt;</span><span class="w"> </span><span class="mi">0</span><span class="p">),</span>
+<a id="__codelineno-56-10" name="__codelineno-56-10" href="#__codelineno-56-10"></a><span class="w">  </span><span class="k">CONSTRAINT</span><span class="w"> </span><span class="p">[</span><span class="n">ARTICLES_ck_nom</span><span class="p">]</span><span class="w"> </span><span class="k">CHECK</span><span class="w"> </span><span class="p">([</span><span class="n">nom</span><span class="p">]</span><span class="w"> </span><span class="o">&lt;&gt;</span><span class="w"> </span><span class="s1">&#39;&#39;</span><span class="p">),</span>
+<a id="__codelineno-56-11" name="__codelineno-56-11" href="#__codelineno-56-11"></a><span class="w">  </span><span class="k">CONSTRAINT</span><span class="w"> </span><span class="p">[</span><span class="n">ARTICLES_ck_prix</span><span class="p">]</span><span class="w"> </span><span class="k">CHECK</span><span class="w"> </span><span class="p">([</span><span class="n">prix</span><span class="p">]</span><span class="w"> </span><span class="o">&gt;=</span><span class="w"> </span><span class="mi">0</span><span class="p">),</span>
+<a id="__codelineno-56-12" name="__codelineno-56-12" href="#__codelineno-56-12"></a><span class="w">  </span><span class="k">CONSTRAINT</span><span class="w"> </span><span class="p">[</span><span class="n">ARTICLES_ck_stockactuel</span><span class="p">]</span><span class="w"> </span><span class="k">CHECK</span><span class="w"> </span><span class="p">([</span><span class="n">stockactuel</span><span class="p">]</span><span class="w"> </span><span class="o">&gt;=</span><span class="w"> </span><span class="mi">0</span><span class="p">),</span>
+<a id="__codelineno-56-13" name="__codelineno-56-13" href="#__codelineno-56-13"></a><span class="w">  </span><span class="k">CONSTRAINT</span><span class="w"> </span><span class="p">[</span><span class="n">ARTICLES_ck_stockminimum</span><span class="p">]</span><span class="w"> </span><span class="k">CHECK</span><span class="w"> </span><span class="p">([</span><span class="n">stockminimum</span><span class="p">]</span><span class="w"> </span><span class="o">&gt;=</span><span class="w"> </span><span class="mi">0</span><span class="p">)</span>
+<a id="__codelineno-56-14" name="__codelineno-56-14" href="#__codelineno-56-14"></a><span class="p">)</span>
+<a id="__codelineno-56-15" name="__codelineno-56-15" href="#__codelineno-56-15"></a><span class="k">ON</span><span class="w"> </span><span class="p">[</span><span class="k">PRIMARY</span><span class="p">]</span>
+<a id="__codelineno-56-16" name="__codelineno-56-16" href="#__codelineno-56-16"></a><span class="k">GO</span>
+</code></pre></div>
+<p>Тепер настав час внести деякі дані в таблицю [ARTICLES]. Для цього скористаємося її панеллю [Data]:</p>
+<p><img src="images/1000000000000173000000661BC0810F.png" width="297" height="82" style="width:7.848cm;height:2.161cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/1000000000000173000000661BC0810F.png" /></p>
+<p>Кнопка [+] дозволяє додати рядок, а кнопка [-] — видалити його. Дані вводяться шляхом простого введення тексту в поля кожного рядка таблиці. Рядок підтверджується натисканням кнопки [Post Edit], розташованої нижче:</p>
+<p><img src="images/100000000000014E000000217C59589A.png" width="234" height="23" style="width:6.181cm;height:0.609cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000014E000000217C59589A.png" /></p>
+<p>Створимо два товари:</p>
+<p><img src="images/100000000000013B00000091C434733C.png" width="252" height="116" style="width:6.668cm;height:3.067cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000013B00000091C434733C.png" /></p>
+<p>[MS SQL Manager] дозволяє формувати запити SQL за допомогою опції [Tools/Show SQL Editor] або [F12]. Тоді ми отримуємо доступ до розширеного редактора запитів SQL, за допомогою якого можна відтворювати запити. Вони зберігаються в пам’яті, тож можна повернутися до запиту, який вже було відтворено. Ось приклад:</p>
+<p><img src="images/100000000000015500000059AACE0FB4.png" width="273" height="71" style="width:7.22cm;height:1.879cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000015500000059AACE0FB4.png" /></p>
+<p>Виконуємо запит SQL за допомогою кнопки [Execute], розташованої вище. Отримуємо такий результат:</p>
+<p><img src="images/100000000000012B0000007C4160AB28.png" width="239" height="99" style="width:6.331cm;height:2.618cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000012B0000007C4160AB28.png" /></p>
+<p>На цьому ми завершимо наші демонстрації. Комбінація [MS SQL Manager - MSDE], як і комбінація [IBExpert - Firebird], також чудово підходить для вивчення баз даних. </p>
+<h2 id="315-odbc-msde">3.15. <span style="color: #4f81bd">Створити джерело ODBC [MSDE]</span></h2>
+<p>Драйвер ODBC для сервера SQL зазвичай встановлюється за замовчуванням на комп’ютерах з ОС Windows.</p>
+<ul>
+  <li>Запустити інструмент [Démarrer -&gt; Paramètres -&gt; Outil de configuration -&gt; Outils d&#x27;administration -&gt; Sources de données ODBC]:
+  </li>
+</ul>
+
+<p><img src="images/10000000000002300000004F5D5AC060.png" width="392" height="55" style="width:10.368cm;height:1.461cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000002300000004F5D5AC060.png" /></p>
+<ul>
+  <li>з’явиться таке вікно:
+  </li>
+</ul>
+
+<p><img src="images/10000000000001C9000000A624EE6794.png" width="320" height="116" style="width:8.46cm;height:3.067cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000001C9000000A624EE6794.png" /></p>
+<ul>
+  <li>додамо [Add] — нове джерело системних даних (панель [System DSN]), яке пов’яжемо з базою MSDE, яку ми створили в попередньому розділі:
+  </li>
+</ul>
+
+<p><img src="images/10000000000001A2000001554A2FC10C.png" width="334" height="273" style="width:8.848cm;height:7.22cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000001A2000001554A2FC10C.png" /></p>
+<ul>
+  <li>Спочатку нам потрібно вказати драйвер ODBC, який буде використовуватися. Вище ми вибираємо драйвер для [SQL Server], а потім переходимо до [Terminer]. Після цього запускається майстер драйвера ODBC для [SQL Server]:
+  </li>
+</ul>
+
+<p><img src="images/1000000000000169000001413C3D98D1.png" width="289" height="257" style="width:7.638cm;height:6.787cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/1000000000000169000001413C3D98D1.png" /></p>
+<ul>
+  <li>заповнюємо різні поля:
+  </li>
+</ul>
+
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div markdown="block">
+<div class="highlight"><pre><span></span><code><a id="__codelineno-57-1" name="__codelineno-57-1" href="#__codelineno-57-1"></a>Nom [odbc-msde-articles]
+</code></pre></div>
+</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">назва джерела ODBC — може бути будь-якою</div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div markdown="block">
+<div class="highlight"><pre><span></span><code><a id="__codelineno-58-1" name="__codelineno-58-1" href="#__codelineno-58-1"></a>Description
+</code></pre></div>
+</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">може бути будь-яким</div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div markdown="block">
+<div class="highlight"><pre><span></span><code><a id="__codelineno-59-1" name="__codelineno-59-1" href="#__codelineno-59-1"></a>Serveur SQLMap
+<a id="__codelineno-59-2" name="__codelineno-59-2" href="#__codelineno-59-2"></a>portable_tahe\msde140405
+</code></pre></div>
+</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">назва сервера MSDE, на якому зберігаються дані джерела ODBC</div></td></tr></table>
+
+<ul>
+  <li>створюємо [Suivant] для надання нової інформації:
+  </li>
+</ul>
+
+<p><img src="images/100000000000016C0000013EF1B8A5C5.png" width="291" height="254" style="width:7.698cm;height:6.727cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000016C0000013EF1B8A5C5.png" /></p>
+<ul>
+  <li>заповнюємо різні поля:
+  </li>
+</ul>
+
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div markdown="block">
+<div class="highlight"><pre><span></span><code><a id="__codelineno-60-1" name="__codelineno-60-1" href="#__codelineno-60-1"></a>Authentification SQL Server
+</code></pre></div>
+</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">вказуємо, що підключатимемося до джерела даних ODBC з іменем користувача, зареєстрованим на сервері MSDE</div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div markdown="block">
+<div class="highlight"><pre><span></span><code><a id="__codelineno-61-1" name="__codelineno-61-1" href="#__codelineno-61-1"></a>ID de connexion [admarticles]
+</code></pre></div>
+</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">логін користувача</div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div markdown="block">
+<div class="highlight"><pre><span></span><code><a id="__codelineno-62-1" name="__codelineno-62-1" href="#__codelineno-62-1"></a>Mot de passe [mdparticles]
+</code></pre></div>
+</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">пароль користувача</div></td></tr></table>
+
+<ul>
+  <li>Зверніть увагу, що ми вперше використовуємо користувача (admarticles, mdparticles), створеного в попередньому розділі. Знову виконуємо [Suivant], щоб отримати наступний новий аркуш:
+  </li>
+</ul>
+
+<p><img src="images/10000000000001280000013F4CF43D16.png" width="237" height="255" style="width:6.258cm;height:6.749cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000001280000013F4CF43D16.png" /></p>
+<ul>
+  <li>заповнюємо різні поля:
+  </li>
+</ul>
+
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div markdown="block">
+<div class="highlight"><pre><span></span><code><a id="__codelineno-63-1" name="__codelineno-63-1" href="#__codelineno-63-1"></a>Changer la base ...
+</code></pre></div>
+</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">вибираємо базу [dbarticles] як базу за замовчуванням для користувача [admarticles]</div></td></tr></table>
+
+<ul>
+  <li>вводимо [Suivant], щоб отримати наступний новий аркуш:
+  </li>
+</ul>
+
+<p><img src="images/100000000000016D000001415D1A7652.png" width="292" height="257" style="width:7.721cm;height:6.787cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000016D000001415D1A7652.png" /></p>
+<ul>
+  <li>приймаємо значення за замовчуванням і створюємо [Terminer]. Наводимо підсумок характеристик джерела ODBC, яке буде створено:
+  </li>
+</ul>
+
+<p><img src="images/100000000000019D00000157488DAC85.png" width="289" height="240" style="width:7.648cm;height:6.348cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000019D00000157488DAC85.png" /></p>
+<ul>
+  <li>Кнопка [Tester la source de données] дає нам можливість перевірити правильність введених даних. Переконайтеся, що процес MSDE запущено, а потім перевірте з’єднання:
+  </li>
+</ul>
+
+<p><img src="images/100000000000012D000000A4B339D3F7.png" width="241" height="131" style="width:6.368cm;height:3.47cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000012D000000A4B339D3F7.png" /></p>
+<ul>
+  <li>тепер ми впевнені, що пара [admarticles, mdparticles] розпізнається.
+  </li>
+</ul>
+
+<p>Для проведення додаткових тестів читач може дотримуватися процедури, описаної в розділі<a href="#testersourceodbc"><u><span style="color: #0563c1"> 3.10</span></u></a>.</p>
+<h2 id="316-msde">3.16. <span style="color: #4f81bd">Рядок підключення до бази даних MSDE</span></h2>
+<ul>
+  <li>запустіть Visual Studio та відкрийте оглядач серверів [Affichage/Explorateur de serveurs]:
+  </li>
+</ul>
+
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/10000000000000B20000006D4A42F95B.png" width="142" height="87" style="display:inline-block; margin:4px;width:3.768cm;height:2.311cm;" class="odt-zoomable" data-zoom-src="images/10000000000000B20000006D4A42F95B.png" /></td></tr></table>
+
+<ul>
+  <li>клацніть правою кнопкою миші на [Connexion de données] і виберіть опцію [Ajouter une connexion]:
+  </li>
+</ul>
+
+<p><img src="images/1000000000000162000001090766D8DA.png" width="247" height="186" style="width:6.548cm;height:4.911cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/1000000000000162000001090766D8DA.png" /></p>
+<ul>
+  <li>у панелі [Provider] вкажіть, що ви хочете використовувати джерело SQL Server, а потім перейдіть до панелі [Connection]. Зверніть увагу, що тут не використовується драйвер ODBC.
+  </li>
+</ul>
+
+<p><img src="images/10000000000001B20000018E7DFA7404.png" width="347" height="334" style="width:9.178cm;height:8.848cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000001B20000018E7DFA7404.png" /></p>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div markdown="block">
+<div class="highlight"><pre><span></span><code><a id="__codelineno-64-1" name="__codelineno-64-1" href="#__codelineno-64-1"></a>Nom de serveur
+<a id="__codelineno-64-2" name="__codelineno-64-2" href="#__codelineno-64-2"></a>[portable1_tahe\msde140405]
+</code></pre></div>
+</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">назва сервера MSDE, до якого здійснюється підключення</div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div markdown="block">
+<div class="highlight"><pre><span></span><code><a id="__codelineno-65-1" name="__codelineno-65-1" href="#__codelineno-65-1"></a>Nom d&#39;utilisateur [admarticles]
+</code></pre></div>
+</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">ідентифікатор, який потрібно використовувати для підключення до бази даних</div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div markdown="block">
+<div class="highlight"><pre><span></span><code><a id="__codelineno-66-1" name="__codelineno-66-1" href="#__codelineno-66-1"></a>Mot de passe [mdparticles]
+</code></pre></div>
+</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">пароль, пов&#x27;язаний із цим ідентифікатором</div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div markdown="block">
+<div class="highlight"><pre><span></span><code><a id="__codelineno-67-1" name="__codelineno-67-1" href="#__codelineno-67-1"></a>base de données [dbarticles]
+</code></pre></div>
+</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">база даних, з якою потрібно працювати</div></td></tr></table>
+
+<p>Кнопка [Tester la connexion] дозволяє перевірити правильність введених даних:</p>
+<p><img src="images/100000000000011B000000ACDD9BAD26.png" width="198" height="121" style="width:5.241cm;height:3.191cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000011B000000ACDD9BAD26.png" /></p>
+<ul>
+  <li>підтвердити роботу майстра за допомогою [OK]. Досить дивно, але у новому вікні запитуються параметри з’єднання:
+  </li>
+</ul>
+
+<p><img src="images/10000000000001B10000009F74A3D3F9.png" width="346" height="111" style="width:9.16cm;height:2.939cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000001B10000009F74A3D3F9.png" /></p>
+<ul>
+  <li>вводимо їх знову та виконуємо [OK]. Після цього джерело даних з’являється у вікні [Explorateur de serveurs] у Visual Studio:
+  </li>
+</ul>
+
+<p><img src="images/1000000000000141000000F85245F936.png" width="257" height="198" style="width:6.787cm;height:5.248cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/1000000000000141000000F85245F936.png" /></p>
+<ul>
+  <li>двічі клацнувши на таблиці [ARTICLES], ми отримуємо доступ до даних таблиці:
+  </li>
+</ul>
+
+<p><img src="images/10000000000000FD0000005737580C0B.png" width="203" height="70" style="width:5.359cm;height:1.84cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000000FD0000005737580C0B.png" /></p>
+<ul>
+  <li>якщо клацнути правою кнопкою миші на посилання [portable1_tahe\msde140405.dbarticles.admarticles] на панелі [Explorateur de serveurs] і вибрати опцію [Propriétés], можна отримати доступ до властивостей з’єднання:
+  </li>
+</ul>
+
+<p><img src="images/10000000000001EB000000DBC783EBF2.png" width="393" height="175" style="width:10.388cm;height:4.641cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000001EB000000DBC783EBF2.png" /></p>
+<ul>
+  <li>рядок з&#x27;єднання [ConnectString] — це важлива властивість, яку варто знати, оскільки код .NET потребує її для встановлення з&#x27;єднання з базою даних. У цьому випадку цей рядок з&#x27;єднання має вигляд:
+  </li>
+</ul>
+
+<div class="highlight"><pre><span></span><code><a id="__codelineno-68-1" name="__codelineno-68-1" href="#__codelineno-68-1"></a>Provider=SQLOLEDB.1;Persist Security Info=False;User ID=admarticles;Initial Catalog=dbarticles;Data Source=portable1_tahe\msde140405;Use Procedure for Prepare=1;Auto Translate=True;Packet Size=4096;Workstation ID=PORTABLE1_TAHE;Use Encryption for Data=False;Tag with column collation when possible=False
+</code></pre></div>
+<p>Багато елементів цього рядка підключення мають значення за замовчуванням. Можна обмежитися таким рядком підключення:</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-69-1" name="__codelineno-69-1" href="#__codelineno-69-1"></a>&quot;Provider=SQLOLEDB.1;Persist Security Info=False;User ID=admarticles;Initial Catalog=dbarticles;Data Source=portable1_tahe\msde140405;PASSWORD=mdparticles&quot;
+</code></pre></div>
+
+
+
+
+
+
+
+
+
+  
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  Back to top
+</button>
+        
+      </main>
+      
+        
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner">
+
+      <div>
+        <a href="https://stahe.github.io" target="_blank">
+          https://stahe.github.io
+        </a>
+        <br>
+        Цей навчальний курс, написаний <strong>Сержем Тахе</strong>, надається громадськості на умовах
+        <em>Creative Commons «Вказання авторства — Не для комерційного використання —
+        Поділитися на рівних умовах 3.0 без змін</em>.
+
+      </div>
+
+    </div>
+  </div>
+
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": ".", "features": ["navigation.sections", "navigation.indexes", "navigation.expand", "toc.integrate", "navigation.top"], "search": "assets/javascripts/workers/search.7a47a382.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+    
+    
+      <script src="assets/javascripts/bundle.e71a0d61.min.js"></script>
+      
+        <script src="javascripts/focus.js"></script>
+      
+    
+  </body>
+</html>
